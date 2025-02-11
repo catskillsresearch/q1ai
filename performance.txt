@@ -1,0 +1,713 @@
+my_peer_score,question,forecast,open,duration,forecast
+-223.77640793541593,"Will the Consumer Price Index for All Urban Consumers (CPI-U) exceed 316.000 for August 2024, according to FRED?",0.99,2024-07-11 14:30:00+00:00,61,0.99
+-197.85058641105584,"Will the USDA-posted recall of Perdue Foods LLC's Frozen, Ready-To-Eat Chicken Breast Nugget and Tender Products  be closed before November 16, 2024?",0.05,2024-11-01 14:30:00+00:00,13,0.05
+-195.58199526050083,"Will there be a frontier open-source AI model on October 1, 2024?",0.95,2024-09-02 14:30:00+00:00,29,0.95
+-185.69899957535856,"Will the BLS report an increase in nonfarm payroll numbers of ≥75,000 for November 2024?",0.1,2024-12-02 15:30:00+00:00,3,0.1
+-170.46999974063675,"Will the closing price of CAC 40 be less than or equal to 7,400 and greater than or equal to 7,200 on December 31, 2024?",0.05,2024-12-06 15:30:00+00:00,27,0.05
+-166.91483464156505,Will the average daily temperature for December 2024 recorded by the Barrow/Port Rogers NWS weather station (on the Arctic coast of Alaska) exceed the 1945-2023 average for December?,0.1,2024-12-03 15:30:00+00:00,30,0.1
+-161.84300375708705,Will New Zealand report <275 whooping cough cases for weeks 51 and 52?,0.05,2024-12-03 15:30:00+00:00,35,0.05
+-156.92027430307851,"Will Elon Musk’s net worth differ from the highest other net worth on the Forbes Real-Time Billionaires list by greater than or equal to $100 billion as of January 1, 2025?",0.05,2024-11-08 15:30:00+00:00,54,0.05
+-148.4553245451642,"Will the BLS report an increase in nonfarm payroll numbers of ≥175,000 for November 2024?",0.1,2024-12-02 15:30:00+00:00,3,0.1
+-142.10536576792668,"On Sept 30, 2024 will more than 300 measles cases have been reported in the United States in 2024?",0.95,2024-08-20 14:30:00+00:00,41,0.95
+-141.80127101666938,Will the average daily temperature for December 2024 recorded by the Barrow/Port Rogers NWS weather station (on the Arctic coast of Alaska) exceed the 1945-2023 average for December by ≥4 degrees F?,0.1,2024-12-03 15:30:00+00:00,29,0.1
+-138.40824333200953,"Will a US Vice Presidential debate be held before October 1, 2024?",0.95,2024-08-07 14:30:00+00:00,55,0.95
+-137.44951699755333,Will Bluesky reach 30 million users before 1 January 2025?,0.95,2024-11-22 15:30:00+00:00,39,0.95
+-134.51100837620828,"Will Kamala Harris say ""I'm speaking"" in the presidential debate with Donald Trump?",0.85,2024-09-09 14:30:00+00:00,1,0.85
+-132.87075704198958,"Will there be a deadly attack within Israel causing at least five deaths before October 1, 2024?",0.878,2024-09-19 14:30:00+00:00,12,0.878
+-131.3818513662089,"Will SpaceX fail to make any new posts on its Updates page before January 1, 2025? ",0.05,2024-11-29 15:30:00+00:00,34,0.05
+-130.11464110984932,"Will West Virginia have 1.4 million or more residents living in drought on December 31, 2024?",0.95,2024-11-07 15:30:00+00:00,54,0.95
+-129.4476245882602,"Will the closing price of CAC 40 be greater than 7,400 on December 31, 2024?",0.9,2024-12-06 15:30:00+00:00,27,0.9
+-128.71781365425383,"Will Kalshi outrank the Wells Fargo Mobile App in the top free Finance apps on December 31, 2024?",0.85,2024-11-14 15:30:00+00:00,47,0.85
+-117.81198937993572,"Will Kalshi outrank Coinbase in the top free Finance apps on December 31, 2024?",0.85,2024-11-06 15:30:00+00:00,55,0.85
+-113.06481750906906,"Before August 22, 2024, will President Joe Biden take any of these specific actions to end his candidacy for re-election?",0.03,2024-07-16 14:30:00+00:00,7,0.03
+-112.7827894296943,"Will the temperature in Phoenix, AZ remain below 80 degrees F in the entire month of December 2024?",0.9,2024-11-26 15:30:00+00:00,9,0.9
+-109.72512453264473,"Will any of the Waltons be worth $100 billion or more on September 30, 2024, according to Forbes?",0.9420000000000001,2024-09-19 14:30:00+00:00,11,0.9420000000000001
+-103.16237776157888,"Will AMC Theatres file for bankruptcy before January 1, 2025?",0.75,2024-11-19 15:30:00+00:00,43,0.75
+-101.89748989883596,"Will Tesla's stock price be at least $340 a share on December 31, 2024?",0.2,2024-12-06 15:30:00+00:00,27,0.2
+-100.51846138843821,"Will USA, Sweden, England, or France win the 2024 Warhammer 40,000 World Team Championship?",0.08,2024-07-25 14:30:00+00:00,17,0.08
+-98.59042664417629,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.3%?,0.1,2024-08-22 14:30:00+00:00,19,0.1
+-97.65238301905805,"Will the Chicago White Sox lose 124 games in the 2024 MLB season, before October 1, 2024?",0.93,2024-09-16 14:30:00+00:00,15,0.93
+-96.61728501583414,Will Donald Trump sweep all 7 battleground states in the 2024 election?,0.05,2024-10-31 14:30:00+00:00,9,0.05
+-94.57168411436484,"Will Kalshi be #1 in the free apps in the Apple App Store on November 5, 2024?",0.05,2024-10-31 14:30:00+00:00,7,0.05
+-94.13811505692863,"Will the Russian government officially ban YouTube before January 1, 2025?",0.85,2024-10-25 14:30:00+00:00,69,0.85
+-93.83834069608938,"Will the CDC's assessment of the risk posed by mpox to the US general public exceed ""Very Low"" before October 1, 2024?",0.05,2024-08-23 14:30:00+00:00,20,0.05
+-92.46006402994134,"Before December 31, 2024, will Tech Crunch report new layoffs at Tesla?",0.85,2024-11-20 15:30:00+00:00,41,0.85
+-89.16658225214904,"Will the US enact export controls for some generative AI software before 2025?
+",0.75,2024-11-15 15:30:00+00:00,46,0.75
+-88.65795259047094,"On September 17, 2024, will Nvidia's market capitalization be larger than Apple's?",0.85,2024-08-13 14:30:00+00:00,35,0.85
+-88.35341297412228,"At the end of 2024, will Wikipedia still list Venezuela as ""currently"" blocking access to Twitter/X?",0.2,2024-10-25 14:30:00+00:00,68,0.2
+-87.47339832745868,"Will Ukrainian forces capture Tetkino (51°16'45.1""N 34°16'57.7""E) before October 1, 2024?",0.8,2024-08-26 14:30:00+00:00,37,0.8
+-87.28069576747353,"Will the USDA-posted recall of Boar's Head deli meat be closed before December 1, 2024?",0.1,2024-10-23 14:30:00+00:00,23,0.1
+-85.0545689789745,"Will Nikola Corporation file for bankruptcy before January 1, 2025?",0.85,2024-12-09 15:30:00+00:00,24,0.85
+-84.97967336599822,"Will the domestic opening weekend box office revenue of Y2K, scheduled to open December 6, 2024, exceed $5,000,000?",0.9,2024-11-25 15:30:00+00:00,15,0.9
+-80.18540386167156,"Will US airline passenger volume be for the week of Christmas through New Years Eve 2024 be greater than 19 million, according to the TSA?",0.85,2024-12-13 15:30:00+00:00,21,0.85
+-79.5618708292639,"Will the temperature in Anchorage, Alaska ever go below 0 degrees F in the entire month of December 2024?",0.95,2024-11-26 15:30:00+00:00,36,0.95
+-78.271579889509,"Will the lowest temperature recorded in Anchorage, Alaska during the entire month of December 2024 be lower than the lowest temperature recorded in Chicago, IL for the month?",0.85,2024-11-27 15:30:00+00:00,35,0.85
+-75.00337070252472,"Will the extent of the H5N1 outbreak in dairy cows on Sept 30, 2024, be between 200 and 300 herds?",0.1,2024-07-17 14:30:00+00:00,77,0.1
+-73.87951570315573,"Will Virgin Galactic fail to make make any new posts on its News page before January 1, 2025? ",0.9,2024-11-22 15:30:00+00:00,36,0.9
+-73.52656950424858,"Will North Korea deploy military personnel to Ukraine before January 1, 2025?",0.85,2024-11-15 15:30:00+00:00,51,0.85
+-71.22252924670974,"Will SpaceX re-use a Starship booster before January 1, 2025?",0.75,2024-10-30 14:30:00+00:00,64,0.75
+-68.58648616607228,"Between July 17 and July 28, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 4 and less than or equal to 6?",0.21,2024-07-15 14:30:00+00:00,13,0.21
+-68.3738066288251,"Will Greystone Logistics, Inc., file its 10-K annual report with the SEC before October 1, 2024?",0.3,2024-09-05 14:30:00+00:00,8,0.3
+-68.01134394244761,"Will the Crimean Bridge be hit with an attack before January 1, 2025?",0.75,2024-11-13 15:30:00+00:00,49,0.75
+-66.63291321436967,"Will any of these large tech companies announce layoffs before October 1, 2024?",0.8859999999999999,2024-09-20 14:30:00+00:00,11,0.8859999999999999
+-63.12812175721404,"Will Kalshi outrank Robinhood in the top free Finance apps on December 31, 2024?",0.75,2024-11-19 15:30:00+00:00,42,0.75
+-62.194763792018165,"Will Robert F. Kennedy Jr. suspend his 2024 presidential campaign before September 24, 2024?",0.1,2024-08-12 14:30:00+00:00,11,0.1
+-61.98227861118316,Will the number of FBI firearms background checks initiated through the NICS exceed 3.0M for November 2024?,0.7,2024-11-19 15:30:00+00:00,21,0.7
+-61.873598676822866,"Will the year-over-year increase in rent in Orlando, FL in November 2024 be greater than or equal to 1.0%, according to Zillow?",0.05,2024-11-25 15:30:00+00:00,16,0.05
+-59.36501834950979,Will China's youth unemployment rate be greater than 18.0 for August 2024?,0.25,2024-09-06 14:30:00+00:00,13,0.25
+-59.219982062853184,"Will Travis Kelce and Taylor Swift officially announce their engagement before January 1, 2025?",0.75,2024-10-22 14:30:00+00:00,72,0.75
+-58.06493362027008,"Will exactly 1 Starship launch reach an altitude of 160 kilometers between July 1, 2024 and Sept 30, 2024?",0.8,2024-07-11 14:30:00+00:00,83,0.8
+-57.736279965836886,"Will the US national average retail price of regular gasoline between $3.020 and $3.080 (inclusive) for the week of December 9, 2024?",0.85,2024-12-04 15:30:00+00:00,7,0.85
+-57.40554253565175,Will Apple announce an iPhone with 40W fast charging by the end of its September 2024 event?,0.9,2024-08-23 14:30:00+00:00,18,0.9
+-57.12635413030537,"Will the USDA-posted recall of Michael Foods Inc.'s Fair Meadow Foundations Liquid Egg Products issued June 30, 2024 be closed before October 1, 2024?",0.264,2024-09-17 14:30:00+00:00,13,0.264
+-56.85184270311063,"Will Ukrainian forces capture Rylsk, Russia before October 1, 2024?",0.75,2024-08-14 14:30:00+00:00,49,0.75
+-56.59396803499638,"Will the XEC COVID-19 variant account for at least 50% of the variants monitored in the US before January 5, 2025?",0.7,2024-11-04 15:30:00+00:00,63,0.7
+-55.78058905716466,"Will Claude 3.5 Opus be released before October 1, 2024?",0.85,2024-08-21 14:30:00+00:00,42,0.85
+-55.46922757956413,"Will the Spanish Wikipedia first exceed 2 million articles before Seotember 15, 2024?",0.9,2024-07-26 14:30:00+00:00,50,0.9
+-53.959747685822805,"Will the US Congress's 538 approval rating be greater than or equal to 22.0% on December 30, 2024?",0.6,2024-11-27 15:30:00+00:00,34,0.6
+-53.107344072153644,"Will the year-over-year increase in rent in Los Angeles, CA in November 2024 be greater than or equal to 2.0%, according to Zillow?",0.05,2024-11-25 15:30:00+00:00,16,0.05
+-52.81463295255029,Will the S&P 500 index go up in December 2024?,0.85,2024-11-12 15:30:00+00:00,49,0.85
+-52.60972163226174,"Before October 1, 2024, will Tech Crunch report new layoffs at Amazon?",0.8,2024-09-04 14:30:00+00:00,27,0.8
+-52.59843514679728,"Will Joe Rogan endorse Donald Trump in the 2024 election before November 5, 2024?",0.05,2024-10-29 14:30:00+00:00,9,0.05
+-51.59747951993575,"Will ""slaughterbots"" kill at least 50 people outside a military conflict by 2025?
+
+",0.175,2024-11-04 15:30:00+00:00,59,0.175
+-51.448351449060176,"Will the value of China's CSI 300 stock index at market close on December 31st, 2024 be greater than or equal to 4,150?",0.7,2024-12-13 15:30:00+00:00,20,0.7
+-51.42800438152139,"Will Sam Altman's net worth exceed $1 billion on the Forbes Real-Time Billionaires List on December 31, 2024?",0.3,2024-11-01 14:30:00+00:00,61,0.3
+-51.39192058223759,Will the number of FBI firearms background checks initiated through the NICS exceed 2.8M for November 2024?,0.7,2024-11-19 15:30:00+00:00,21,0.7
+-51.114275933915,"Will South Carolina have 300,000 or more residents living in drought on December 31, 2024?",0.3,2024-11-20 15:30:00+00:00,41,0.3
+-49.39640293075413,"Will Elon Musk’s net worth differ from the highest other net worth on the Forbes Real-Time Billionaires list by greater than or equal to $40 billion and less than or equal to $70 billion as of January 1, 2025?",0.75,2024-11-08 15:30:00+00:00,54,0.75
+-49.13980197580971,Will any major Atlantic hurricanes (Category 3 or higher) occur in September 2024?,0.4,2024-09-12 14:30:00+00:00,15,0.4
+-48.70478304177902,"Will Joe Biden sign 4 or more executive orders after Election Day and before January 1, 2025?",0.2,2024-12-06 15:30:00+00:00,22,0.2
+-47.98098355605958,"Will Missouri voters approve Missouri Amendment 7, which would prohibit ranked-choice voting in the state?",0.4,2024-10-31 14:30:00+00:00,7,0.4
+-47.493586236929126,"Before December 31, 2024, will Tech Crunch report new layoffs at Google or Alphabet?",0.75,2024-11-20 15:30:00+00:00,41,0.75
+-46.66064704482275,"Before October 1, 2024, will Tech Crunch report new layoffs at Google or Alphabet?",0.85,2024-08-12 14:30:00+00:00,50,0.85
+-45.6431836953812,"Before October 1, 2024, will there be an armed forces death in a conflict opposing China to Taiwan, the United States, the Philippines, or Japan?",0.7,2024-08-14 14:30:00+00:00,49,0.7
+-45.29913047503934,"Will Joe Biden sign 2 or more executive orders after Election Day and before January 1, 2025?",0.325,2024-12-06 15:30:00+00:00,22,0.325
+-44.326420815497215,"Will Russia start a second mobilization wave before October 1, 2024, according to the Institute for the Study of War?",0.6,2024-09-03 14:30:00+00:00,28,0.6
+-44.324805183041,"Will Blue Origin launch its New Glenn rocket before January 1, 2025?",0.6,2024-12-13 15:30:00+00:00,20,0.6
+-43.95413965552037,Will Green be the closest color to the 2025 Pantone Color of the Year?,0.65,2024-11-15 15:30:00+00:00,20,0.65
+-43.74209881753307,"Will Benjamin Netanyahu remain Prime Minister of Israel through Sept 30, 2024?",0.27,2024-07-15 14:30:00+00:00,79,0.27
+-43.36007856507961,"On Sept 30, 2024 will more than 400 measles cases have been reported in the United States in 2024?",0.8,2024-08-20 14:30:00+00:00,41,0.8
+-43.161935058023985,"Will Trump's lead over Biden be greater than 2 and less than or equal to 3 on July 15, 2024, according to 538's national polling average?",0.25,2024-07-09 14:30:00+00:00,8,0.25
+-42.982855029615415,"Will Ukrainian forces capture Korenevo (51°24'37.7""N 34°54'02.2""E) before October 1, 2024?",0.7,2024-08-26 14:30:00+00:00,37,0.7
+-42.51898397819296,"Will the USD be worth 0.935 EUR or more at the close of trading on any day before October 1, 2024?",0.75,2024-08-16 14:30:00+00:00,46,0.75
+-42.38432445179033,"Will Russia control Pokrovsk Before October 1, 2024?",0.7,2024-09-02 14:30:00+00:00,29,0.7
+-42.11619996137841,Will Individual Neutral Athletes Win ≥15 Gold Medals at the Paris 2024 Olympics?,0.7,2024-07-12 14:30:00+00:00,30,0.7
+-42.06709720508734,"Will the US confirm Clade I mpox infections before October 1, 2024?",0.75,2024-08-23 14:30:00+00:00,40,0.75
+-41.70190923553437,"Will be Donald Trump's net favorability rating on December 27, 2024 be less than -6?",0.65,2024-12-03 15:30:00+00:00,27,0.65
+-41.58843125584398,"Will the Crimean Bridge be hit with an attack before Sept 30, 2024?",0.8,2024-08-13 14:30:00+00:00,48,0.8
+-40.54138224420578,"On July 17, 2024, will Nvidia's market capitalization be larger than Apple's?",0.7,2024-07-08 14:30:00+00:00,10,0.7
+-39.880007415536184,Will the US Federal Reserve's balance sheet have less than $6.8 trillion in assets at the end of December 2024?,0.6,2024-12-02 15:30:00+00:00,26,0.6
+-39.001931979278034,"Will Joe Biden's 538 approval rating be greater than or equal to 38.5% on December 30, 2024?",0.6,2024-11-27 15:30:00+00:00,34,0.6
+-38.998527869173046,Will New Zealand report >375 whooping cough cases for weeks 51 and 52?,0.75,2024-12-03 15:30:00+00:00,35,0.75
+-38.77081059817527,"Between August 21 and Sept 11, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 6 and less than or equal to 7?",0.75,2024-08-19 14:30:00+00:00,23,0.75
+-38.60025249626608,"Between August 21 and Sept 11, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 6 and less than or equal to 8?",0.8,2024-08-19 14:30:00+00:00,23,0.8
+-38.569577909067036,"Will Iran carry out a deadly attack within Israel before September 1, 2024?",0.75,2024-08-06 14:30:00+00:00,25,0.75
+-38.07899832192603,"Will the Warren Buffett Indicator exceed 200% before September 17, 2024?
+",0.8,2024-08-20 14:30:00+00:00,28,0.8
+-37.648922049616516,"Will Iran carry out a deadly attack within Israel before October 1, 2024?",0.7,2024-08-12 14:30:00+00:00,50,0.7
+-37.464691773394634,"Will the domestic opening weekend box office revenue of The Lord of The Rings: The War of the Rohirrim, scheduled to open December 13, 2024, exceed $20,000,000?",0.7,2024-11-21 15:30:00+00:00,26,0.7
+-37.344143190412005,Will China's youth unemployment rate be greater than 18.0 and less than or equal to 19.0 for October 2024?,0.55,2024-11-07 15:30:00+00:00,21,0.55
+-37.2039791752978,Will either Matt Dolan or Jane Timken be announced as the successor to occupy JD Vance's Senate seat?,0.7,2024-11-14 15:30:00+00:00,49,0.7
+-37.15938746821553,"Will Bashar al-Assad be President of Syria on December 31, 2024?",0.85,2024-12-05 15:30:00+00:00,26,0.85
+-36.62848842122218,"Will diplomatic expulsions or recalls take place between the Philippines and China before September 30, 2024?",0.75,2024-08-14 14:30:00+00:00,47,0.75
+-36.521070790530956,"Will the CBOE S&P 500 3-Month Volatility Index (VXVCLS) be higher Year-over-Year on October 30, 2024?",0.75,2024-10-21 14:30:00+00:00,14,0.75
+-35.96551648755698,Will the Fed cut rates by 50 bps at their September meeting?,0.25,2024-08-22 14:30:00+00:00,27,0.25
+-35.346306933561145,"Will Emmanuel Macron be President of France on December 31, 2024?",0.6,2024-12-05 15:30:00+00:00,26,0.6
+-35.10476374098884,"On October 31, 2024, will Nvidia's market capitalization be larger than Apple's?",0.65,2024-10-21 14:30:00+00:00,14,0.65
+-33.098511781054604,"Will Donald Trump's net favorability rating be higher than -8 as reported by 538 on October 1, 2024?",0.7,2024-08-05 14:30:00+00:00,58,0.7
+-32.62294344889663,Will Luke Combs win an award in any of these 2024 CMA Awards categories?,0.75,2024-11-07 15:30:00+00:00,13,0.75
+-32.61945957963906,"Will Ukraine withdraw from Kursk before October 1, 2024?",0.65,2024-08-21 14:30:00+00:00,42,0.65
+-32.38132454221278,"Will the state of Delaware's Division of Corporations list OpenAI as an ""Exempt"" entity on December 31, 2024?",0.15,2024-12-03 15:30:00+00:00,28,0.15
+-31.880439340802972,"Will Arkansas have 1 million or more residents living in drought on December 31, 2024?",0.4,2024-11-14 15:30:00+00:00,47,0.4
+-31.5527165492275,"Before 2025, will OpenAI's commercial operations cease to be governed by its nonprofit board of directors?
+",0.7,2024-11-14 15:30:00+00:00,47,0.7
+-31.391725541622485,"Will the domestic opening weekend box office revenue of Kraven the Hunter, scheduled to open December 13, 2024, exceed $20,000,000?",0.7,2024-11-20 15:30:00+00:00,27,0.7
+-29.6906519528352,"Will Joe Biden sign 3 or more executive orders after Election Day and before January 1, 2025?",0.3,2024-12-06 15:30:00+00:00,22,0.3
+-29.638217691631056,Will Tadej Pogačar win the Tour de France 2024?,0.38,2024-07-10 14:30:00+00:00,13,0.38
+-29.507384943868463,"Will there be 1000 or more deaths due to armed conflict between Israel and Hezbollah before October 1, 2024?",0.25,2024-08-05 14:30:00+00:00,49,0.25
+-29.42422710613247,"Will the yield curve be inverted on Friday September 27, 2024?",0.634,2024-09-17 14:30:00+00:00,10,0.634
+-29.133489303066717,Will China's youth unemployment rate be less than or equal to 17.0 for November 2024?,0.2,2024-11-13 15:30:00+00:00,50,0.2
+-28.997578748987472,Will the time gap between the first and second place finishers in the 2024 Tour de France be more than 3 minutes?,0.25,2024-07-08 14:30:00+00:00,15,0.25
+-28.81852724675806,Will the 2024 return of professional investor Howard Marks beat the return of any of the politicans tracked by Quiver Quantitative?,0.6,2024-12-02 15:30:00+00:00,29,0.6
+-28.344714137401198,Will Jonas Vingegaard win the Tour de France 2024?,0.65,2024-07-10 14:30:00+00:00,13,0.65
+-28.198316052901742,Will the Federal Register list 3 or more executive orders by President Joe Biden for November 2024?,0.6,2024-11-12 15:30:00+00:00,19,0.6
+-27.99153997542561,"Will any of the Waltons be worth $100 billion or more on December 31, 2024, according to Forbes?",0.3,2024-11-20 15:30:00+00:00,42,0.3
+-27.855003568532275,"Will there be a debate between Kamala Harris and Donald Trump on September 4, 2024?",0.5,2024-08-06 14:30:00+00:00,29,0.5
+-26.359810647193818,"On December 30, 2024, Will Microsoft have the largest market cap in the world?",0.1,2024-11-18 15:30:00+00:00,43,0.1
+-25.936068867303447,Will the BLS report an increase in nonfarm payroll numbers for November 2024?,0.6,2024-12-02 15:30:00+00:00,3,0.6
+-25.927536998439834,"Will ""Feelslikeimfallinginlove"" by Coldplay win the award for Best Rock at the 2024 MTV VMAs?",0.5,2024-08-28 14:30:00+00:00,14,0.5
+-25.729097685259244,Will Jelly Roll win an award in any of these 2024 CMA Awards categories?,0.65,2024-11-11 15:30:00+00:00,9,0.65
+-25.388552001340422,"Will OpenAI's o1 remain the top LLM in all categories of Chatbot Arena on November 30, 2024?
+",0.45,2024-11-06 15:30:00+00:00,25,0.45
+-25.340107397255082,"Will be Donald Trump's net favorability rating on December 27, 2024 be greater than or equal to -6 and less than or equal to -4?",0.6,2024-12-03 15:30:00+00:00,27,0.6
+-25.109678869573894,Will the New York Yankees lose the 2024 World Series in baseball in exactly 7 games?,0.4,2024-10-23 14:30:00+00:00,9,0.4
+-25.07707086577194,"Will exactly 1 or 2 Starship launches reach an altitude of 160 kilometers between July 1, 2024 and Sept 30, 2024?",0.75,2024-07-11 14:30:00+00:00,83,0.75
+-24.399068246172472,"Will the total market cap of all cryptocurrencies be more than $2 trillion on September 29, 2024?",0.4,2024-07-30 14:30:00+00:00,61,0.4
+-24.327455553549918,"Will the Mt Seymour ski resort be listed as Open by On the Snow's Ski Report on December 13, 2024?",0.85,2024-11-21 15:30:00+00:00,21,0.85
+-23.451949037876425,"Will Ukrainian forces capture B. Soldatskoe (51°20'15.4""N 35°30'27.1""E) before October 1, 2024?",0.5,2024-08-26 14:30:00+00:00,37,0.5
+-23.101390186193353,"Will Donald Trump debate the Democratic nominee for president less than twice before October 1, 2024?",0.4,2024-07-26 14:30:00+00:00,68,0.4
+-22.87959210517126,"Will either of Donald Trump's campaign managers get fired, resign, or otherwise leave their positions before October 1, 2024?",0.7,2024-08-22 14:30:00+00:00,40,0.7
+-22.461273407507377,"Between August 21 and Sept 11, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 7 and less than or equal to 8?",0.6,2024-08-19 14:30:00+00:00,23,0.6
+-22.137112062343093,Will Red be the closest color to the 2025 Pantone Color of the Year?,0.4,2024-11-15 15:30:00+00:00,20,0.4
+-21.665091785031173,"Will Donald Trump debate the Democratic nominee for president more than once before October 1, 2024?",0.65,2024-08-12 14:30:00+00:00,51,0.65
+-21.38856800689512,"Will YouTube be banned in Russia before October 1, 2024?",0.75,2024-08-07 14:30:00+00:00,56,0.75
+-21.03165086226838,Will Blue be the closest color to the 2025 Pantone Color of the Year?,0.6,2024-11-15 15:30:00+00:00,20,0.6
+-20.913199710625666,"Will Daniel Penny be convicted in connection with the death of Jordan Neely before January 1, 2025?",0.7,2024-12-04 15:30:00+00:00,29,0.7
+-19.841719873521985,Will Atlético Mineiro win the 2024 Copa Libertadores?,0.6,2024-11-06 15:30:00+00:00,25,0.6
+-19.732007368122527,"Will Donald Trump have more than 15 million TikTok followers on Sept 30, 2024?",0.8,2024-07-31 14:30:00+00:00,61,0.8
+-19.382916358645865,Will a Claude model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 4th Quarter of 2024?,0.4,2024-10-28 14:30:00+00:00,66,0.4
+-19.170150198771953,"Will more than 40 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.7,2024-08-08 14:30:00+00:00,38,0.7
+-18.92671217989143,"Will Alaska voters approve Alaska Ballot Measure 2, which would repeal ranked-choice voting and nonpartisan primaries in the state?",0.55,2024-10-30 14:30:00+00:00,24,0.55
+-18.305332302285695,"Will Donald Trump's net favorability rating be higher than -8 as reported by 538 on September 1, 2024?",0.65,2024-08-05 14:30:00+00:00,27,0.65
+-17.94839749082372,"On December 31, 2024, will Cruise operate a rider-only ride-hailing service anywhere in the United States?
+
+",0.3,2024-11-15 15:30:00+00:00,46,0.3
+-17.832595907047114,Will China's youth unemployment rate be greater than 18.0 and less than or equal to 19.0 for November 2024?,0.55,2024-11-13 15:30:00+00:00,50,0.55
+-17.738961283867646,"Will the Warren Buffett Indicator exceed 200% before September 17, 2024?
+",0.7,2024-07-18 14:30:00+00:00,61,0.7
+-17.421385215046346,"Will an avian influenza virus in humans be declared a “Public Health Emergency of International Concern” by the World Health Organization before Sept 30, 2024?",0.55,2024-07-18 14:30:00+00:00,76,0.55
+-16.711537939609148,Will New Zealand report greater than or equal to 275 and less than or equal to 375 whooping cough cases for weeks 51 and 52?,0.6,2024-12-03 15:30:00+00:00,35,0.6
+-16.685561797878716,"Will the Alta ski resort be listed as Open by On the Snow's Ski Report on November 22, 2024?",0.6,2024-11-12 15:30:00+00:00,11,0.6
+-16.62842485921501,"On October 31, 2024, will VoteHub's Early Voting Tracker show Democrats having 2/3rd or higher of the mail and absentee ballots returned in Pennsylvania?",0.7,2024-10-24 14:30:00+00:00,11,0.7
+-16.609751924601376,"Will Ukrainian forces capture Kursk Nuclear Plant 51°40'30.1""N 35°36'11.5""E before October 1, 2024?",0.3,2024-08-26 14:30:00+00:00,37,0.3
+-14.968310856579343,"Will the next interstellar object be discovered before September 30, 2024?
+",0.6,2024-07-24 14:30:00+00:00,70,0.6
+-14.94670310469619,"Will there be a culturally significant development in aging research before January 1, 2025?
+",0.3,2024-11-04 15:30:00+00:00,59,0.3
+-14.91850405063638,"Will Florida voters approve Amendment 3, which would legalize marijuana for adults 21 years old and older?",0.75,2024-10-30 14:30:00+00:00,8,0.75
+-14.871812474814977,Will the Schwab Trading Activity Index be lower for October 2024 than it was for September 2024?,0.65,2024-10-22 14:30:00+00:00,16,0.65
+-14.57923348733421,Will Donald Trump win Arizona and Georgia in the 2024 election?,0.4,2024-10-29 14:30:00+00:00,11,0.4
+-14.505951353657437,"Will Elon Musk be the richest person in the world on December 31, 2024, according to Forbes?",0.65,2024-11-04 15:30:00+00:00,58,0.65
+-14.138765162345726,"Will Donald Trump debate the Democratic nominee for president more than once before October 1, 2024?",0.6,2024-07-26 14:30:00+00:00,68,0.6
+-13.946112980168524,Will exactly 1 major Atlantic hurricane (Category 3 or higher) occur in September 2024?,0.3,2024-09-12 14:30:00+00:00,19,0.3
+-13.792141223493372,Will Mayor Brandon Scott receive 70% of the vote in the 2024 Baltimore mayoral race?,0.3,2024-10-28 14:30:00+00:00,19,0.3
+-13.755368370118143,"Will former First Lady of Pakistan Bushra Bibi be arrested before January 1, 2025?",0.7,2024-12-04 15:30:00+00:00,29,0.7
+-13.563602685344586,Will the New York Yankees lose the 2024 World Series in baseball in exactly 6 games?,0.3,2024-10-23 14:30:00+00:00,9,0.3
+-13.178358038666182,"Will Edmundo González be deprived of liberty before October 1, 2024?",0.8,2024-09-04 14:30:00+00:00,27,0.8
+-13.075592917310027,Will the domestic opening weekend box office revenue of Mufasa: The Lion King exceed that of Sonic the Hedgehog 3?,0.65,2024-11-22 15:30:00+00:00,32,0.65
+-13.059001643548298,Will the S&P 500 index go up in November 2024?,0.55,2024-10-24 14:30:00+00:00,36,0.55
+-12.782218284851014,"Will Russia have control of Chasiv Yar on December 31, 2024?",0.575,2024-10-24 14:30:00+00:00,68,0.575
+-12.770533519307902,"Will California Senate Bill 1047, the ""Safe and Secure Innovation for Frontier Artificial Intelligence Models Act,"" be enacted before October 1, 2024?",0.65,2024-08-08 14:30:00+00:00,53,0.65
+-12.676739423774368,Will Democratic Congressman Don Davis be re-elected in North Carolina's 1st Congressional District in the 2024 election?,0.6,2024-10-31 14:30:00+00:00,7,0.6
+-12.442325146062931,Will Magnus Carlsen win the Speed Chess Championship 2024?,0.4,2024-08-30 14:30:00+00:00,9,0.4
+-12.353806141293921,Will Tesla increase its deliveries in Q3 2024 compared with Q2 2024? ,0.5,2024-07-22 14:30:00+00:00,72,0.5
+-12.334977613532267,"Will Google have over a 90% global search engine market share, according to StatCounter, on December 31, 2024?",0.85,2024-11-14 15:30:00+00:00,47,0.85
+-12.290054626247256,Will China's youth unemployment rate be greater than 17.0 and less than or equal to 18.0 for November 2024?,0.6,2024-11-13 15:30:00+00:00,50,0.6
+-12.234600504963748,"Between July 17 and July 28, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 4 and less than or equal to 5?",0.36,2024-07-15 14:30:00+00:00,13,0.36
+-12.108867943896422,Will The Bear win the 2024 Primetime Emmy Award for Outstanding Comedy Series?,0.7,2024-09-04 14:30:00+00:00,11,0.7
+-12.058464910784465,"Will the closing value of Tesla's shares be at least $230 on September 30, 2024?",0.524,2024-09-18 14:30:00+00:00,12,0.524
+-11.850757246357635,Will armed conflicts between the Republic of China (Taiwan) and the People's Republic of China (PRC) lead to at least 100 deaths before 2025?,0.3,2024-11-06 15:30:00+00:00,56,0.3
+-11.688649810619184,"Will JD Vance's 538 favorability be greater than or equal to 39.0% on December 30, 2024?",0.45,2024-11-27 15:30:00+00:00,34,0.45
+-11.618066425735496,"Will the CDC report 12 to 20 total human cases of H5 in the United States on October 1, 2024?",0.45,2024-07-25 14:30:00+00:00,68,0.45
+-11.469362460832397,"In Nebraska will Initiative 439, the Right to Abortion Initiative, receive more votes than Initiative 434, the Prohibit Abortions After the 1st Trimester Amendment?",0.55,2024-11-01 14:30:00+00:00,6,0.55
+-11.452157150460993,"Will Merck stock continuously remain below its all-time high before January 1, 2025?",0.7,2024-11-07 15:30:00+00:00,55,0.7
+-11.244230502301004,Will Donald Trump outperform Rick Scott in Florida in the 2024 election?,0.6,2024-10-29 14:30:00+00:00,9,0.6
+-11.100084359443999,"Will Tesla's stock price be at least $300 a share on December 31, 2024?",0.7,2024-12-06 15:30:00+00:00,27,0.7
+-10.882546826085612,"Before December 31, 2024, will Tech Crunch report new layoffs at Google or Alphabet?",0.65,2024-10-24 14:30:00+00:00,68,0.65
+-10.252924259377417,Will a Llama model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 4th Quarter of 2024?,0.3,2024-10-28 14:30:00+00:00,66,0.3
+-10.216138438180918,Will a Grok model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 4th Quarter of 2024?,0.3,2024-10-28 14:30:00+00:00,66,0.3
+-10.050519968410558,"Before October 1, 2024, will Donald Trump and Kamala Harris shake hands in any of their debates, if any happen?",0.25,2024-07-31 14:30:00+00:00,41,0.25
+-9.794440894937765,"Will Kamala Harris's 538 approval rating be greater than or equal to 44.0% on December 30, 2024?",0.525,2024-11-27 15:30:00+00:00,34,0.525
+-9.58731303155504,"Will Hawaiian Electric Company file for bankruptcy before September 30, 2024?",0.5,2024-07-24 14:30:00+00:00,69,0.5
+-9.572503847128495,"Before January 5, 2025, will the KP lineage constitute less than 50% of the COVID-19 variants monitored in the US?",0.5,2024-11-04 15:30:00+00:00,56,0.5
+-9.344086126487674,"Will cannabis be removed from Schedule I of the Controlled Substance Act before September 30, 2024?",0.6,2024-07-23 14:30:00+00:00,71,0.6
+-9.156460805523597,"Will Joe Biden announce before July 31, 2024 that he will not accept the Democratic Party's nomination for President?",0.15,2024-07-08 14:30:00+00:00,21,0.15
+-8.975016463185758,"Will Jeff Bezos be the 1st or 2nd richest person in the world on September 30, 2024, according to Forbes?",0.8,2024-08-19 14:30:00+00:00,42,0.8
+-8.967077345780101,"Will Revolut obtain a UK banking license before September 30, 2024?
+",0.6,2024-07-24 14:30:00+00:00,68,0.6
+-8.85259840963445,Will the number of FBI firearms background checks initiated through the NICS exceed 2.6M for November 2024?,0.7,2024-11-19 15:30:00+00:00,21,0.7
+-8.695912451295877,"Will diplomatic expulsions or recalls take place between the Philippines and China before September 30, 2024?",0.65,2024-07-11 14:30:00+00:00,83,0.65
+-8.674274878525221,Will Baby Reindeer win the 2024 Primetime Emmy Award for Outstanding Limited or Anthology Series?,0.35,2024-09-02 14:30:00+00:00,13,0.35
+-8.50476298345375,"Will Saudi Arabia establish diplomatic relations with Israel before September 30, 2024?
+",0.5,2024-07-26 14:30:00+00:00,66,0.5
+-8.411206157186395,"Will Kamala Harris's net favorability rating be higher than -8 as reported by 538 on September 1, 2024?",0.55,2024-08-05 14:30:00+00:00,27,0.55
+-8.11052110878699,Will Nvidia have the largest market cap in the world at the end of 2024?,0.7,2024-11-22 15:30:00+00:00,41,0.7
+-7.994917111979288,"Will the minimum wage in Türkiye (Turkey) increase again before September 30, 2024?
+",0.55,2024-07-23 14:30:00+00:00,71,0.55
+-7.974447938139701,"Will Ukrainian forces capture Glushkovo (51°20'43.9""N 34°38'54.9""E) before October 1, 2024?",0.6,2024-08-26 14:30:00+00:00,37,0.6
+-7.883010005969375,Will the International Criminal Court bring charges against Benjamin Netanyahu before 2025?,0.1,2024-11-06 15:30:00+00:00,23,0.1
+-7.724270518503264,"Will Russia start a second mobilization wave before September 30, 2024, according to the Institute for the Study of War?",0.55,2024-07-23 14:30:00+00:00,69,0.55
+-7.61558699481298,"Will William Ruto cease to be President of Kenya before October 1, 2024?",0.5,2024-07-19 14:30:00+00:00,75,0.5
+-7.588344333818749,"Will the Spanish Wikipedia first exceed 2 million articles betweeen September 15, 2024 and October 1, 2024?",0.6,2024-07-26 14:30:00+00:00,67,0.6
+-7.535336242054786,"Will the US Supreme Court's 538 approval rating be greater than or equal to 41.0% on December 30, 2024?",0.6,2024-11-27 15:30:00+00:00,34,0.6
+-7.332864048596036,"Will the Atlantic Ocean's daily mean sea surface temperature surpass 2023's record peak temperature before October 1, 2024?",0.8,2024-07-25 14:30:00+00:00,73,0.8
+-7.227524697196938,Will John Thune succeed Mitch McConnell as Republican Leader of the US Senate?,0.6,2024-11-07 15:30:00+00:00,6,0.6
+-7.154186273887158,Will Bo Nix be the starting quarterback for the Denver Broncos in their Week 4 game against the New York Jets?,0.47,2024-07-11 14:30:00+00:00,80,0.47
+-7.112556691169601,"Will the Spanish Wikipedia first exceed 2 million articles before October 1, 2024?",0.8,2024-07-26 14:30:00+00:00,67,0.8
+-6.799697135636647,"Will the median net worth on Bloomberg's Billionaires Index be above $10.2 billion on September 16, 2024?",0.7,2024-08-02 14:30:00+00:00,45,0.7
+-6.557699082275349,"Will the Secretary of the US Department of Health and Human Services declare a public health emergency for mpox (monkeypox) before October 1, 2024?",0.65,2024-08-15 14:30:00+00:00,47,0.65
+-6.404080489210646,Will the same nation win more than one women's team sport at the 2024 Olympics?,0.6,2024-07-19 14:30:00+00:00,23,0.6
+-5.961296662014864,"Will Oregon voters approve Oregon Measure 117, which would establish ranked-choice voting in the state?",0.6,2024-10-30 14:30:00+00:00,8,0.6
+-5.588054715038707,"Will a country other than Poland, Germany, USA, Sweden, England, or France win the 2024 Warhammer 40,000 World Team Championship?",0.3,2024-07-25 14:30:00+00:00,17,0.3
+-5.5275108286915335,"Will Trump Media & Technology Group (the owner of Truth Social) stock continuously remain below its all-time high before January 1, 2025?",0.75,2024-11-12 15:30:00+00:00,49,0.75
+-5.429182258535852,"Will Apple announce an iPhone with a graphene thermal system before October 1, 2024?
+",0.5,2024-07-30 14:30:00+00:00,64,0.5
+-5.321501467978807,"Will the bubble in the Magnificent Seven pop before September 30, 2024?
+",0.45,2024-07-22 14:30:00+00:00,67,0.45
+-5.216007608464229,"Will Apple announce a portless iPhone before October 1, 2024?
+",0.4,2024-07-29 14:30:00+00:00,65,0.4
+-5.067400373973542,"Will Nebraska have 1.5 million or more residents living in drought on December 31, 2024?",0.7,2024-11-13 15:30:00+00:00,48,0.7
+-5.066572206367168,"Will the UK Abolish the Two-Child Benefit Cap before January 1, 2025?",0.2,2024-10-24 14:30:00+00:00,70,0.2
+-5.055084797602065,"On October 1, 2024, will Ukraine’s offensives reaching at least five miles into Russian territory include Kursk Oblast and at least 1 other oblast?",0.6,2024-08-14 14:30:00+00:00,49,0.6
+-4.921435988821864,"Will Microsoft stock continuously remain below its all-time high before January 1, 2025?",0.6,2024-11-18 15:30:00+00:00,44,0.6
+-4.667229332660551,"Will the total market cap of all cryptocurrencies be more than $1.5 trillion on September 29, 2024?",0.65,2024-07-30 14:30:00+00:00,61,0.65
+-4.594620208894751,"Will we detect an exoplanet atmosphere with >5% oxygen atmosphere before 2025?
+",0.1,2024-11-20 15:30:00+00:00,43,0.1
+-4.5284171466250855,"Will Laredo Oil, Inc., file its 10-K annual report with the SEC before October 1, 2024?",0.44,2024-09-18 14:30:00+00:00,12,0.44
+-4.453986628588374,"Will the Prime Minister of France belong to a coalition other than New Popular Front or Together on July 30, 2024?",0.4,2024-07-10 14:30:00+00:00,20,0.4
+-4.348967591271481,Will Gukesh Dommaraju win the 2024 World Chess Championship?,0.45,2024-11-01 14:30:00+00:00,40,0.45
+-4.11863984393434,"Will US airline passenger volume be for the week of Christmas through New Years Eve 2024 be greater than 17 million and less than 18 million, according to the TSA?",0.575,2024-12-13 15:30:00+00:00,21,0.575
+-3.88338198747618,"Will Bausch Health, Inc., file for bankruptcy before January 1, 2025?",0.2,2024-11-18 15:30:00+00:00,45,0.2
+-3.353919393535159,Will the S&P 500 index go up in September 2024?,0.55,2024-08-12 14:30:00+00:00,51,0.55
+-3.1180580611693696,"Will the CDC confirm a case of Marburg virus disease in a US resident before January 1, 2025?",0.1,2024-11-18 15:30:00+00:00,45,0.1
+-2.669758476211285,"Will marijuana still be listed as a US Schedule I controlled substance on December 31, 2024?",0.7,2024-11-29 15:30:00+00:00,32,0.7
+-2.6615021278008064,"Will a senolytic therapy be approved for commercial sale by the US FDA before January 1, 2025?",0.1,2024-10-21 14:30:00+00:00,72,0.1
+-2.5528257109489614,Will at least 24 world records be broken at the 2024 Paris Olympics?,0.75,2024-07-18 14:30:00+00:00,24,0.75
+-2.133899642969619,"In the 2024 US elections, will the party winning the White House differ from the party winning the House of Representatives?",0.55,2024-10-29 14:30:00+00:00,15,0.55
+-2.089297063785435,"Will the Warren Buffett Indicator exceed 205% before November 15, 2024?
+",0.4,2024-10-21 14:30:00+00:00,24,0.4
+-1.9546964541042304,"Will a bilateral ceasefire be announced in the Ukraine war, before January 1, 2025?",0.15,2024-11-19 15:30:00+00:00,44,0.15
+-1.9259769777155764,"Will iRobot file for bankruptcy before January 1, 2025?",0.375,2024-11-18 15:30:00+00:00,45,0.375
+-1.715575247865056,Will the USA win more Gold than Silver medals at the Paris 2024 Olympics?,0.7,2024-07-24 14:30:00+00:00,18,0.7
+-1.2839368205298496,Will Gukesh Dommaraju win the 2024 Grand Chess Tour?,0.2,2024-08-01 14:30:00+00:00,27,0.2
+-1.104095625688446,Will Alireza Firouzja win the Speed Chess Championship 2024?,0.3,2024-08-30 14:30:00+00:00,9,0.3
+-0.9624452372920784,Will AfD's vote share be less than or equal to 28% in the 2024 Brandenburg state election?,0.65,2024-09-12 14:30:00+00:00,14,0.65
+-0.9401453650501673,"Will South Dakota voters approve Constitutional Amendment G, which would provide for a state constitutional right to an abortion?",0.45,2024-10-23 14:30:00+00:00,13,0.45
+-0.8652782938083553,"Will Democrats be ahead in the generic ballot on Election Day, according to 538?",0.45,2024-10-30 14:30:00+00:00,8,0.45
+-0.7897565550731631,"Will a senolytic therapy be approved for commercial sale by the US FDA before September 30, 2024?",0.2,2024-07-24 14:30:00+00:00,70,0.2
+-0.7568337354921245,"Will the median person on Bloomberg's Billionaires Index come from the Energy industry on September 16, 2024?",0.45,2024-07-30 14:30:00+00:00,48,0.45
+-0.5424911243994814,"Will the 500th richest person on Bloomberg's Billionaires Index have $6 billion or more on Monday September 16, 2024?",0.55,2024-07-19 14:30:00+00:00,59,0.55
+-0.4426827798976394,"Will a nuclear weapon be detonated as an act of war before January 1, 2025?
+",0.05,2024-10-21 14:30:00+00:00,72,0.05
+-0.38784752429627195,Will there be a white Christmas in at least 4 of these 9 large European cities in 2024?,0.3,2024-11-01 14:30:00+00:00,59,0.3
+0.05055753881520368,"Before Election Day, will Donald Trump appear on the Call Her Daddy podcast?",0.1,2024-10-24 14:30:00+00:00,14,0.1
+0.08248469038833427,Will Planet Nine be discovered before 2025?,0.05,2024-11-19 15:30:00+00:00,44,0.05
+0.1916937428565109,"Will Spirit Airlines file for bankruptcy before October 1, 2024?",0.55,2024-08-02 14:30:00+00:00,60,0.55
+0.24331073592063354,"Will Joe Biden no longer be US President before January 1, 2025?
+
+",0.05,2024-11-21 15:30:00+00:00,42,0.05
+0.30476024200784724,Will the number of FBI firearms background checks initiated through the NICS exceed 2.4M for November 2024?,0.4,2024-11-19 15:30:00+00:00,21,0.4
+0.3610060571072411,"Will the Crimean Bridge be hit with an attack before Sept 30, 2024?",0.7,2024-07-09 14:30:00+00:00,85,0.7
+0.5100922514438272,"Will Robert F. Kennedy Jr. suspend his 2024 presidential campaign before September 24, 2024?",0.21,2024-07-12 14:30:00+00:00,42,0.21
+0.5357952097436471,"Will ""Dilemma"" by Green Day win the award for Best Rock at the 2024 MTV VMAs?",0.25,2024-08-27 14:30:00+00:00,15,0.25
+0.5614490152973983,"Will Robert F. Kennedy Jr. have more than 15 million TikTok followers on Sept 30, 2024?",0.1,2024-07-31 14:30:00+00:00,61,0.1
+0.5857362239942642,"At the Paris Summer Olympics in 2024, will the men's 100m dash winning time break the Olympic record of 9.63s?",0.3,2024-07-26 14:30:00+00:00,9,0.3
+0.5912927096852902,"Will an AI system be reported to have independently gained unauthorized access to another computer system before 2025?
+
+",0.05,2024-12-09 15:30:00+00:00,24,0.05
+0.6269996861838818,"In the 2024 US elections, will Democrats win both the White House and the House of Representatives?",0.4,2024-10-29 14:30:00+00:00,9,0.4
+0.630588000332809,"Will ""Woman's World"" by Katy Perry achieve a ranking higher than 15th on the Billboard Hot 100 before October 1, 2024?",0.15,2024-08-02 14:30:00+00:00,61,0.15
+0.7261105002886599,"Will YouTube be banned in Russia before October 1, 2024?",0.65,2024-08-27 14:30:00+00:00,35,0.65
+0.7373880440068646,"Will Trump's lead over Biden be greater than 2 and less than or equal to 4 on July 15, 2024, according to 538's national polling average?",0.6,2024-07-09 14:30:00+00:00,8,0.6
+0.9013066748701465,"Will a European Union ban into non-commercial internal combustion engines take effect before January 1, 2025?",0.01,2024-10-29 14:30:00+00:00,64,0.01
+1.0038709867895512,"Before October 1, 2024, will Tech Crunch report new layoffs at Meta, Facebook or Instagram?",0.45,2024-08-27 14:30:00+00:00,35,0.45
+1.0075317748391837,Will Taylor Swift win 5 or more awards at the 2024 MTV Video Music Awards?,0.7,2024-09-05 14:30:00+00:00,6,0.7
+1.0117704264384415,"Will a mouse be confirmed to have lived for 2,500 days before January 1, 2025?
+",0.01,2024-11-11 15:30:00+00:00,52,0.01
+1.1166788231224387,"Will the New York Yankees win more games than the Baltimore Orioles in the 2024 MLB season, before October 1, 2024?",0.6,2024-09-10 14:30:00+00:00,21,0.6
+1.218710752331619,"Will any two countries out of the US, UK, Germany, Canada, France, or Australia curtail diplomatic ties with Israel before 2025, citing Israel’s military actions in Gaza?",0.25,2024-08-23 14:30:00+00:00,40,0.25
+1.219332427552056,"Between July 17 and July 28, 2024, will the strongest geomagnetic storm have a K-index (""Kp"") greater than 5 and less than or equal to 6?",0.39,2024-07-15 14:30:00+00:00,13,0.39
+1.3647095702009884,"Will William Ruto cease to be President of Kenya before October 1, 2024?",0.3,2024-08-01 14:30:00+00:00,62,0.3
+1.730252618400885,"Will JD Vance cease to be Donald Trump's running mate before November 5, 2024?",0.05,2024-10-24 14:30:00+00:00,14,0.05
+1.8246893005489435,"Before October 1, 2024, will Ethiopia and Somalia announce an agreement settling their dispute over the Somaliland port deal?",0.25,2024-09-06 14:30:00+00:00,25,0.25
+1.9943567168433194,"Will Venezuela invade Guyana before September 30, 2024?",0.25,2024-07-30 14:30:00+00:00,62,0.25
+2.1548403506873712,"Will the UK Abolish the Two-Child Benefit Cap before October 1, 2024?",0.2,2024-07-31 14:30:00+00:00,63,0.2
+2.2222401977526705,"Will there be any reported human-to-human transmission of highly pathogenic avian influenza H5N1 globally before Sept 30, 2024?",0.2,2024-08-14 14:30:00+00:00,47,0.2
+2.3115328451744412,"Before October 1, 2024, will Tech Crunch report new layoffs at Nvidia?",0.2,2024-08-28 14:30:00+00:00,34,0.2
+2.3348138284174635,Will Elon Musk have double the wealth of the second richest person on any day before 2025?,0.05,2024-12-06 15:30:00+00:00,27,0.05
+2.345197346783606,"Will Xi Jinping continue leading China through January 1, 2025?",0.95,2024-12-05 15:30:00+00:00,28,0.95
+2.4274836331531877,Will Republican Congressman Anthony D'Esposito be re-elected in New York's 4th Congressional District in the 2024 election?,0.45,2024-10-31 14:30:00+00:00,7,0.45
+2.5174919669096325,"Will the Grouse Mountain ski resort be listed as Open by On the Snow's Ski Report on December 20, 2024?",0.85,2024-12-11 15:30:00+00:00,9,0.85
+2.5468377526928068,"Will Virgin Galactic make any new posts on its News page before October 1, 2024? ",0.73,2024-09-18 14:30:00+00:00,12,0.73
+2.6101363744857586,Will Tesla increase its production in Q3 2024 compared with Q2 2024? ,0.6,2024-08-02 14:30:00+00:00,61,0.6
+2.6164975759228652,"Will at least 200 Benin Bronzes go from the British Museum to Nigeria before January 1, 2025?",0.05,2024-10-24 14:30:00+00:00,70,0.05
+2.971901081253943,Will the Federal Register list exactly zero executive orders by President Joe Biden for December 2024?,0.1,2024-11-18 15:30:00+00:00,10,0.1
+3.0380271159100403,"Will the People's Republic of China control at least half of Taiwan before Sept 30, 2024?",0.05,2024-07-15 14:30:00+00:00,79,0.05
+3.17949837279738,"Will the Prime Minister of France on August 31, 2024 belong to the New Popular Front but not LFI?",0.45,2024-07-29 14:30:00+00:00,32,0.45
+3.2196214547488475,Will Tesla increase its deliveries in Q3 2024 compared with Q2 2024? ,0.65,2024-08-29 14:30:00+00:00,34,0.65
+3.2235466016652934,"Will the year-over-year increase in rent in Providence, RI in November 2024 be greater than or equal to 5.0%, according to Zillow?",0.35,2024-11-25 15:30:00+00:00,16,0.35
+3.236154513916095,"Will South Dakota voters approve Initiated Measure 29, which would legalize recreational marijuana in the state?",0.4,2024-10-31 14:30:00+00:00,7,0.4
+3.241865641349422,"Will the median person on Bloomberg's Billionaires Index be from the United States on September 16, 2024?",0.85,2024-08-27 14:30:00+00:00,20,0.85
+3.2969729802733827,Will Brazil ban the 6x1 work schedule before 1 January 2025?,0.15,2024-11-25 15:30:00+00:00,37,0.15
+3.3233672189687447,"Will Oregon voters approve Measure 118, which would initiate a universal basic income in the state, funded by corporate tax?",0.25,2024-11-04 15:30:00+00:00,3,0.25
+3.3352158078020655,"Will a new nuclear-armed state emerge before January 1, 2025?",0.05,2024-11-14 15:30:00+00:00,52,0.05
+3.370267647800864,"Will Kennedy Iyere win the September 21, 2024 Edo state gubernatorial election in Nigeria?",0.024,2024-09-13 14:30:00+00:00,9,0.024
+3.480037553560476,"In the 2024 US elections, will Republicans win both the White House and the House of Representatives?",0.4,2024-10-29 14:30:00+00:00,15,0.4
+3.5749436850886767,"Will Rivian make any posts at its Stories site before October 1, 2024?",0.75,2024-09-11 14:30:00+00:00,7,0.75
+3.6276384784327864,"Will Kamala Harris's net favorability rating be higher than -8 as reported by 538 on October 1, 2024?",0.6,2024-08-05 14:30:00+00:00,58,0.6
+3.7550338914685777,Will Democrats have a brokered convention in 2024?,0.15,2024-08-14 14:30:00+00:00,8,0.15
+3.7610743283969303,"Will the US restrict access outside the US to some APIs to generative AI before 2025?
+",0.15,2024-11-06 15:30:00+00:00,57,0.15
+3.943308338796853,"Will lab-grown complex vital organs be used successfully in humans before 2025?
+",0.01,2024-11-04 15:30:00+00:00,59,0.01
+4.118170889189553,Will Donald Trump outperform Marsha Blackburn in Tennessee in the 2024 election?,0.7,2024-10-31 14:30:00+00:00,7,0.7
+4.239034229751249,"Will Gannett Co. file for bankruptcy before January 1, 2025?",0.05,2024-12-09 15:30:00+00:00,24,0.05
+4.478997929764287,"Will Massachusetts voters approve Question 4, which would legalize psychedelic substances for adults 21 years old and older?",0.45,2024-10-30 14:30:00+00:00,8,0.45
+4.558085581601592,"Will Nippon Steel acquire US Steel before January 1, 2025?",0.3,2024-10-21 14:30:00+00:00,72,0.3
+4.717044752355701,Will Republican Congressman John Duarte be re-elected in California's 13th Congressional District in the 2024 election?,0.45,2024-10-30 14:30:00+00:00,34,0.45
+4.827602316595449,"Will Kamala Harris be president before January 1, 2025?",0.01,2024-11-04 15:30:00+00:00,58,0.01
+5.138870232015946,"Will another Chinese military aircraft violate Japanese territorial airspace before October 1, 2024?",0.55,2024-08-28 14:30:00+00:00,34,0.55
+5.173074078666399,"Will the US Federal Reserve make an emergency rate cut before September 17, 2024?",0.2,2024-08-08 14:30:00+00:00,39,0.2
+5.3745679971507165,"Will North Dakota voters approve Initiated Measure 5, which would legalize recreational marijuana in the state?",0.4,2024-10-31 14:30:00+00:00,7,0.4
+5.401842684237186,Will Donald Trump Lose in New York State by under 6.0 points in the 2024 election?,0.05,2024-11-04 15:30:00+00:00,2,0.05
+5.585699211112281,"Will the  CBOE S&P 500 3-Month Volatility Index (VXVCLS)	
+ be higher Year-over-Year on July 20, 2024?",0.57,2024-07-09 14:30:00+00:00,14,0.57
+5.597856386288831,"Will Germany win the 2024 Warhammer 40,000 World Team Championship?",0.2,2024-07-25 14:30:00+00:00,17,0.2
+5.618649733943016,Will Republican Congressman Juan Ciscomani be re-elected in Arizona's 6th Congressional District in the 2024 election?,0.65,2024-10-23 14:30:00+00:00,21,0.65
+5.682333257038492,"At the Paris Summer Olympics in 2024, will the men's 100m dash winning time break the Olympic record of 9.63s?",0.1,2024-07-11 14:30:00+00:00,24,0.1
+5.693709267570068,"Will Astro Bot or Final Fantasy 7 Rebirth win Console Game of the Year in the 2024 Golden Joystick Awards?
+",0.6,2024-11-19 15:30:00+00:00,2,0.6
+5.765542223615489,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.2%?,0.5,2024-08-22 14:30:00+00:00,19,0.5
+5.788570162950644,"On December 31, 2024, will exactly 4 US states have Waymo's rider-only ride-hailing service available to the general public?
+",0.1,2024-11-26 15:30:00+00:00,35,0.1
+5.917445323640651,"Will Larry Ellison be ranked in the top 2 of the Forbes Real-Time Billionaires List on December 31, 2024?",0.6,2024-11-19 15:30:00+00:00,42,0.6
+5.958839408805351,"Will the CDC report 21 to 100 total human cases of H5 in the United States on October 1, 2024?",0.4,2024-07-25 14:30:00+00:00,68,0.4
+5.964286190280095,"Will the US national average retail price of regular gasoline be greater than $3.205 on September 30, 2024, according to AAA?",0.386,2024-09-20 14:30:00+00:00,11,0.386
+5.977865633045864,"Will Montana voters approve CI-128, which would add the right to abortion to the state's constitution?",0.65,2024-10-28 14:30:00+00:00,9,0.65
+5.98960791024193,"Will either major party candidate in California’s 22nd Congressional District concede the election before December 1, 2024?",0.6,2024-11-11 15:30:00+00:00,4,0.6
+6.022771063045212,"Will BigBear.AI file for bankruptcy before January 1, 2025?",0.15,2024-10-23 14:30:00+00:00,71,0.15
+6.075364860675083,"Will the Prime Minister of France on August 31, 2024 belong to the France Unbowed (LFI) party?",0.15,2024-07-29 14:30:00+00:00,32,0.15
+6.192589582862393,"Will the New York Yankees win more games than the Cleveland Guardians in the 2024 MLB season, before October 1, 2024?",0.65,2024-09-11 14:30:00+00:00,20,0.65
+6.223496674679401,"Will the United Nations have more than 193 member states before October 1, 2024?",0.05,2024-08-07 14:30:00+00:00,56,0.05
+6.25180484374106,"Will the Accumulated Cyclone Energy of the 2024 Atlantic hurricane season be greater than 100 on October 7, 2024?",0.85,2024-08-08 14:30:00+00:00,58,0.85
+6.283806442950506,"Will there be a large-scale armed conflict in Russia before January 1, 2025?
+",0.05,2024-11-11 15:30:00+00:00,55,0.05
+6.287819330410158,Will Democratic Congressman Jared Golden be re-elected in Maine's 2nd Congressional District in the 2024 election?,0.55,2024-10-30 14:30:00+00:00,18,0.55
+6.354878911566606,"Will China officially announce export restrictions on any additional metals before January 1, 2025?",0.4,2024-10-25 14:30:00+00:00,68,0.4
+6.360452595346562,Will Republican Congressman David Schweikert be re-elected in Arizona's 1st Congressional District in the 2024 election?,0.55,2024-10-25 14:30:00+00:00,17,0.55
+6.4427363941975795,Will a swimmer win the most gold medals at the 2024 Paris Olympics?,0.75,2024-07-16 14:30:00+00:00,26,0.75
+6.4447571532814685,"Will the United Nations have exactly 193 member states on December 31, 2024?",0.9,2024-11-14 15:30:00+00:00,47,0.9
+6.467947896677012,"Will the world remain ""normal"" through 2024, according to the specified criteria?",0.95,2024-11-11 15:30:00+00:00,51,0.95
+6.502498257994783,"Will the United States have 100.0 million or more residents living in drought on December 31, 2024?",0.85,2024-12-11 15:30:00+00:00,20,0.85
+6.9317120332069555,Will Praggnanandhaa Rameshbabu win the 2024 Grand Chess Tour?,0.2,2024-08-01 14:30:00+00:00,27,0.2
+6.937659996340959,"Will US offer India a nuclear submarine before Sept 30, 2024?",0.01,2024-07-09 14:30:00+00:00,85,0.01
+7.001032307649087,"Will Comex Gold Spot prices remain below $2,800 per ounce through December 27, 2024, according to Yahoo Finance?",0.65,2024-11-21 15:30:00+00:00,37,0.65
+7.010234517637093,"On July 21, 2024, will the closing value of BSE SENSEX be greater than 75k and less than or equal to 77k?",0.15,2024-07-12 14:30:00+00:00,11,0.15
+7.041385558538752,"Will George R. R. Martin's “The Winds of Winter” be released before October 1, 2024?",0.1,2024-08-26 14:30:00+00:00,36,0.1
+7.045977288272543,Will Hans Niemann win the Speed Chess Championship 2024?,0.2,2024-08-30 14:30:00+00:00,9,0.2
+7.168068172442738,"Will the opposition candidate, Edmundo González, concede the 2024 Venezuelan election to Maduro before September 2024?",0.1,2024-07-31 14:30:00+00:00,31,0.1
+7.278995018261539,"Will a major cyberattack, virus, worm, etc. that uses LLMs in some important way occur before Sept 30, 2024?",0.35,2024-07-19 14:30:00+00:00,75,0.35
+7.356221357906582,"Will OpenAI announce GPT-5 before September 30, 2024?
+",0.4,2024-07-22 14:30:00+00:00,72,0.4
+7.506284885586441,Will the Seattle-Tacoma-Bellevue WA metro area experience 6 to 10 days with an Air Quality Index value above 150 in the 3rd quarter of 2024?,0.45,2024-08-01 14:30:00+00:00,62,0.45
+7.534249978886429,"Will a publicly-available LLM achieve gold on the International Math Olympiad before October 1, 2024?",0.02,2024-08-07 14:30:00+00:00,56,0.02
+7.564674856265181,"Will a nuclear weapon be detonated as an act of war by Sept 30, 2024?",0.01,2024-07-17 14:30:00+00:00,76,0.01
+7.628858037050274,Will the Dairy Recall Tracker maintained by the Center for Dairy Research show more than 1 recall for December 2024?,0.6,2024-11-21 15:30:00+00:00,41,0.6
+7.749946326813723,Will a ChatGPT model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 3rd Quarter of 2024?,0.78,2024-09-16 14:30:00+00:00,15,0.78
+7.946702276898238,"Will more than 50 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.5,2024-08-08 14:30:00+00:00,38,0.5
+8.081364083563232,"Will Kamala Harris have more than 15 million TikTok followers on Sept 30, 2024?",0.3,2024-07-31 14:30:00+00:00,61,0.3
+8.15485097559662,Will China's youth unemployment rate be greater than 17.0 and less than or equal to 18.0 for August 2024?,0.6,2024-09-06 14:30:00+00:00,13,0.6
+8.175769732417763,"Will Donald Trump debate the Democratic nominee for president before October 1, 2024?",0.6,2024-07-26 14:30:00+00:00,46,0.6
+8.190936385116386,"Bitcoin Extremes: Will 1 bitcoin be worth $100,000 or more before Sept 15, 2024?",0.35,2024-07-17 14:30:00+00:00,59,0.35
+8.222676559500618,Will Fargo win the 2024 Primetime Emmy Award for Outstanding Limited or Anthology Series?,0.4,2024-09-05 14:30:00+00:00,10,0.4
+8.2337698786333,"Will Spotify remove rapper Diddy's songs from Diddy's Spotify page before January 1, 2025?",0.15,2024-10-22 14:30:00+00:00,71,0.15
+8.313019221007314,"Will the Prime Minister of France on August 31, 2024 belong to Macron's ""Together"" coalition?",0.7,2024-07-29 14:30:00+00:00,32,0.7
+8.603143398763232,"On July 21, 2024, will the closing value of BSE SENSEX be greater than 75k and less than or equal to 76k?",0.05,2024-07-12 14:30:00+00:00,11,0.05
+8.657468462184946,"Will country music singer/songwriter Riley Green endorse Donald Trump in the 2024 election before November 5, 2024?",0.05,2024-10-28 14:30:00+00:00,10,0.05
+8.778076441564174,"Will the bubble in the Magnificent Seven pop before September 30, 2024?
+",0.3,2024-08-29 14:30:00+00:00,29,0.3
+8.819107874851543,"Will there be any reported human-to-human transmission of highly pathogenic avian influenza H5N1 globally before Sept 30, 2024?",0.15,2024-07-10 14:30:00+00:00,84,0.15
+8.843453104535028,Will RCP's polling bias for Trump based on national polls in the month before the 2024 election be greater than -1.0 and less than 0 percentage points?,0.35,2024-10-22 14:30:00+00:00,26,0.35
+9.091375752738992,Will the new Prime Minister of Iceland belong to the Left-Green Movement after the 2024 parliamentary elections?,0.01,2024-11-11 15:30:00+00:00,53,0.01
+9.09885063312476,"Before October 1, 2024, will OpenAI announce on the news section of its website that it is planning an IPO?",0.3,2024-08-02 14:30:00+00:00,61,0.3
+9.209855526524633,Will the USA win more Gold than Silver medals at the Paris 2024 Olympics?,0.55,2024-08-06 14:30:00+00:00,5,0.55
+9.362664041494615,"Will Planet Nine be discovered before September 30, 2024?",0.05,2024-07-29 14:30:00+00:00,65,0.05
+9.410062117020827,"Will Ghana declare a winner in its presidential election before January 1, 2025?",0.9,2024-12-05 15:30:00+00:00,6,0.9
+9.516096302668492,"Will a new nuclear-armed state emerge before Sept 30, 2024?",0.01,2024-07-12 14:30:00+00:00,82,0.01
+9.728883168241675,"Will Tether collapse before September 30, 2024?",0.1,2024-07-29 14:30:00+00:00,65,0.1
+9.797559069493408,"Will astronauts Suni Williams and Butch Wilmore still be in space on December 30, 2024?",0.95,2024-11-26 15:30:00+00:00,35,0.95
+9.848715083607479,"Before January 1, 2025, will Tech Crunch report new layoffs at Apple?",0.15,2024-12-10 15:30:00+00:00,23,0.15
+10.061210621907641,"Will Mike McCarthy be the Dallas Cowboys head coach on January 1, 2025?",0.65,2024-10-25 14:30:00+00:00,68,0.65
+10.074987529552292,Will the Olympic record for the men's pole vault be broken at the 2024 Paris Olympics?,0.75,2024-07-17 14:30:00+00:00,19,0.75
+10.08100738487226,"Will at least 5 major hurricanes occur in the 2024 Atlantic hurricane season before Sept 30, 2024?",0.65,2024-07-23 14:30:00+00:00,71,0.65
+10.097594133964702,"Will a book written by a language model make the NY Times Best Seller list before 2025?
+
+",0.05,2024-10-21 14:30:00+00:00,72,0.05
+10.112739401988042,Will someone other than Tadej Pogačar or Jonas Vingegaard win the Tour de France 2024?,0.15,2024-07-10 14:30:00+00:00,13,0.15
+10.151641778782285,"Will Plug Power file for bankruptcy before January 1, 2025?",0.3,2024-11-01 14:30:00+00:00,61,0.3
+10.186120942643884,"Before Election Day, will Kamala Harris appear on the Joe Rogan podcast?",0.2,2024-10-24 14:30:00+00:00,14,0.2
+10.195743302828069,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.1%?,0.25,2024-08-22 14:30:00+00:00,19,0.25
+10.231792926013036,"Will US airline passenger volume for the week of Christmas through New Years Eve 2024 be up year over year, according to the TSA?",0.9,2024-11-29 15:30:00+00:00,35,0.9
+10.262592450228754,"Will there be a US presidential debate between Donald Trump and Kamala Harris held on September 10, 2024?",0.75,2024-08-28 14:30:00+00:00,13,0.75
+10.297062388570628,"Will Poland win the 2024 Warhammer 40,000 World Team Championship?",0.17,2024-07-25 14:30:00+00:00,17,0.17
+10.30211691439719,Will an athlete win more than one medal for tennis at the 2024 Paris Olympics?,0.53,2024-07-22 14:30:00+00:00,14,0.53
+10.327722456018032,"Will the Prime Minister of France belong to the New Popular Front coalition on July 30, 2024?",0.45,2024-07-10 14:30:00+00:00,20,0.45
+10.39262658614014,"Will the Accumulated Cyclone Energy of the 2024 Atlantic hurricane season be greater than 60 on October 7, 2024?",0.98,2024-08-08 14:30:00+00:00,50,0.98
+10.40641568076581,Will an OpenAI model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 4th Quarter of 2024?,0.85,2024-10-28 14:30:00+00:00,66,0.85
+10.435860944293015,"Will be Donald Trump's net favorability rating on December 27, 2024 be greater than -4?",0.6,2024-12-03 15:30:00+00:00,27,0.6
+10.66143482507311,Will AfD's vote share be more than 28% and less than or equal to 30% in the 2024 Brandenburg state election?,0.4,2024-09-12 14:30:00+00:00,14,0.4
+10.69440308691263,"Will the extent of the H5N1 outbreak in dairy cows on Sept 30, 2024, be less than 300 herds?",0.68,2024-07-17 14:30:00+00:00,77,0.68
+10.955394061820702,"Will the total market cap of all cryptocurrencies be more than $1.5 trillion and less than or equal to $2 trillion on September 29, 2024?",0.35,2024-07-30 14:30:00+00:00,61,0.35
+10.971025260389045,"Will the temperature in San Francisco, CA ever go below 40 degrees F in the entire month of December 2024?",0.05,2024-11-26 15:30:00+00:00,37,0.05
+11.128054700407542,"Will at least one of Andrea Bocelli's concerts at Madison Square Garden on December 18 or 19, 2024 sell out?",0.75,2024-11-22 15:30:00+00:00,42,0.75
+11.14597452341086,"Will William Ruto cease to be President of Kenya before January 1, 2025?",0.05,2024-10-24 14:30:00+00:00,69,0.05
+11.42064003376064,"Will TikTok US be sold to a US entity before Sept 30, 2024?",0.2,2024-07-12 14:30:00+00:00,82,0.2
+11.452098474218262,"Will the CDC's assessment of the risk posed by mpox to the US general public exceed ""High"" before October 1, 2024?",0.01,2024-08-23 14:30:00+00:00,40,0.01
+11.489314545038125,"Will Nick Sirianni cease to be the Philadelphia Eagles head coach before January 1, 2025?",0.1,2024-11-18 15:30:00+00:00,45,0.1
+11.632497874484335,"Will Jensen Huang be in the top 10 of the Forbes Real-Time Billionaires List on September 30, 2024?",0.4,2024-08-28 14:30:00+00:00,33,0.4
+11.792594616244305,Will Starliner Calypso undock from ISS before September 16?,0.97,2024-09-04 14:30:00+00:00,3,0.97
+11.909343173252099,"Will France have a new Prime Minister before January 1, 2025?",0.95,2024-12-06 15:30:00+00:00,6,0.95
+12.046139526992258,"Will the domestic box office opening of ""Deadpool & Wolverine"" be higher than that of ""Deadpool"" and ""The Wolverine"" combined?",0.9,2024-07-18 14:30:00+00:00,11,0.9
+12.136981289788302,"Will the US see a large-scale riot between July 17, 2024 and Sept 30, 2024?",0.05,2024-07-19 14:30:00+00:00,75,0.05
+12.240042295726548,Will a Gemini model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 3rd Quarter of 2024?,0.4,2024-09-16 14:30:00+00:00,15,0.4
+12.25058257141267,"Will astronauts Suni Williams and Butch Wilmore be on Earth on September 15, 2024?",0.7,2024-08-06 14:30:00+00:00,40,0.7
+12.315407020140032,"Will the U.S. have passed legislation that requires cybersecurity around AI models before 2025?
+",0.05,2024-10-29 14:30:00+00:00,65,0.05
+12.458139943901152,"Will Elon Musk be the richest person in the world on September 30, 2024, according to Forbes?",0.85,2024-08-09 14:30:00+00:00,52,0.85
+12.51363963315325,Will Violet be the closest color to the 2025 Pantone Color of the Year?,0.3,2024-11-15 15:30:00+00:00,20,0.3
+12.640174580574461,"Will the number of active US oil drilling rigs exceed 590 on December 27, 2024?",0.075,2024-11-19 15:30:00+00:00,38,0.075
+12.718721249285187,Will the Real-time Sahm Rule Recession Indicator increase Year-over-Year for Aug 2024?,0.7,2024-07-08 14:30:00+00:00,59,0.7
+12.76305141525531,Will AfD's vote share be more than 30% and less than or equal to 32% in the 2024 Brandenburg state election?,0.25,2024-09-12 14:30:00+00:00,14,0.25
+12.80326773900842,"Will more than 10 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.99,2024-08-08 14:30:00+00:00,8,0.99
+12.828385263745854,"Will WeWork continuously operate through January 1, 2025, without announcing Adam Neumann's return as CEO?",0.9,2024-11-20 15:30:00+00:00,43,0.9
+12.88555205549044,Will exactly 3 major Atlantic hurricane (Category 3 or higher) occur in September 2024?,0.1,2024-09-12 14:30:00+00:00,20,0.1
+12.924829587834438,Will 4 or more goals be scored in the two semi-final games combined in the 2024 UEFA European Championship?,0.7,2024-07-08 14:30:00+00:00,2,0.7
+12.967572529706493,"Will the median person on Bloomberg's Billionaires Index be from the United States on December 20, 2024?",0.7,2024-11-29 15:30:00+00:00,21,0.7
+13.068037327996596,"Will a non-test nuclear weapon be detonated by October 1, 2024?",0.05,2024-08-22 14:30:00+00:00,40,0.05
+13.201403015037503,"Will the year-over-year increase in prices of homes in Baltimore, MD in November 2024 be greater than or equal to 2.0%, according to Zillow?",0.85,2024-11-25 15:30:00+00:00,16,0.85
+13.277544965960763,"Before January 1, 2025, will Anthropic announce on the news section of its website that it is planning an IPO?",0.05,2024-11-11 15:30:00+00:00,51,0.05
+13.334104686049846,"Will the CDC report more than 100 total human cases of H5 in the United States on October 1, 2024?",0.05,2024-07-25 14:30:00+00:00,69,0.05
+13.361897394783751,"Will the US see a large-scale riot between July 17, 2024 and Sept 30, 2024?",0.1,2024-08-20 14:30:00+00:00,42,0.1
+13.439713666976537,"Before October 1, 2024, will Tech Crunch report new layoffs at Netflix?",0.3,2024-08-19 14:30:00+00:00,43,0.3
+13.46649200639871,"On Sept 30, 2024 will more than 200 and less than or equal to 300 measles cases have been reported in the United States in 2024?",0.75,2024-07-16 14:30:00+00:00,80,0.75
+13.504726423258342,"Will IBM raise its Pay-as-you-go quantum computing prices before January 1, 2025?",0.1,2024-11-08 15:30:00+00:00,54,0.1
+13.614833407067891,"Will Ohio voters approve Ohio Issue 1, which seeks to end gerrymandering in the state?",0.6,2024-10-30 14:30:00+00:00,8,0.6
+13.679092237520527,Will Alireza Firouzja win the 2024 Grand Chess Tour?,0.4,2024-08-01 14:30:00+00:00,27,0.4
+13.689963330440682,Will November 2024 have a global temperature increase of >1.31 degrees?,0.95,2024-12-04 15:30:00+00:00,9,0.95
+13.723278638301723,"Will US airline passenger volume for the Veterans Day weekend of 2024 be up year over year, according to the TSA?",0.85,2024-10-21 14:30:00+00:00,23,0.85
+13.864834091115291,"Will the Prime Minister of France belong to the Together coalition on July 30, 2024?",0.6,2024-07-10 14:30:00+00:00,20,0.6
+13.889259809804873,"Will Candy Meehan survive the recall vote in Norwood, Colorado, scheduled for December 10, 2024?",0.6,2024-12-03 15:30:00+00:00,9,0.6
+14.081209544773555,"Will the US government end its agreement directly allowing Verisign to manage the authoritative domain name registry for the .com TLD, before August 3, 2024?",0.15,2024-07-18 14:30:00+00:00,18,0.15
+14.146512901060552,"Will a Israel-Hamas conflict ceasefire lasting at least 30 days be agreed to before August 31, 2024?",0.3,2024-07-22 14:30:00+00:00,39,0.3
+14.194923726948156,"Will the yield curve be non-inverted on Friday December 27, 2024?",0.85,2024-11-21 15:30:00+00:00,36,0.85
+14.214196415277353,Will exactly 2 major Atlantic hurricanes (Category 3 or higher) occur in September 2024?,0.2,2024-09-12 14:30:00+00:00,19,0.2
+14.325205512375744,"Will someone other than Fabiano Caruana, Alireza Firouzja, Praggnanandhaa Rameshbabu, or Gukesh Dommaraju win the 2024 Grand Chess Tour?",0.05,2024-08-01 14:30:00+00:00,27,0.05
+14.379198093145416,"Will at least 200 Benin Bronzes go from the British Museum to Nigeria before October 1, 2024?",0.02,2024-08-13 14:30:00+00:00,50,0.02
+14.499680616302967,Will Yellow be the closest color to the 2025 Pantone Color of the Year?,0.2,2024-11-15 15:30:00+00:00,20,0.2
+14.608160927063416,"Will Donald Trump's 538 favorability be greater than or equal to 44.0% on December 30, 2024?",0.85,2024-11-26 15:30:00+00:00,35,0.85
+14.864460007884198,"Will the CDC's assessment of the risk posed by mpox to the US general public exceed ""Moderate"" before October 1, 2024?",0.01,2024-08-23 14:30:00+00:00,40,0.01
+14.911419020392382,Will China's youth unemployment rate be greater than 19.0 for October 2024?,0.3,2024-11-07 15:30:00+00:00,21,0.3
+14.92465500497534,"Will Trump's lead over Biden be greater than 3 and less than or equal to 4 on July 15, 2024, according to 538's national polling average?",0.2,2024-07-09 14:30:00+00:00,8,0.2
+14.961621179103426,"Will the 500th richest person on Bloomberg's Billionaires Index have $6.5 billion or more on Monday December 30, 2024?",0.65,2024-10-23 14:30:00+00:00,69,0.65
+14.98709231172859,"Will the Accumulated Cyclone Energy of the 2024 Atlantic hurricane season be greater than 80 on October 7, 2024?",0.95,2024-08-08 14:30:00+00:00,55,0.95
+14.988158884413416,"Will the Federal Reserve cut interest rates before September 30, 2024?",0.6,2024-07-22 14:30:00+00:00,58,0.6
+15.23184970021567,"On July 21, 2024, will the closing value of BSE SENSEX be greater than 76k and less than or equal to 77k?",0.07,2024-07-12 14:30:00+00:00,11,0.07
+15.26509514118058,"On September 30, 2024, will JD Vance be the Republican nominee for vice president in the 2024 election?",0.85,2024-07-29 14:30:00+00:00,63,0.85
+15.27834645930188,Will Fabiano Caruana win the 2024 Grand Chess Tour?,0.6,2024-08-01 14:30:00+00:00,27,0.6
+15.374703573164647,Will Morgan Wallen win an award in any of these 2024 CMA Awards categories?,0.85,2024-11-12 15:30:00+00:00,8,0.85
+15.414555524041347,"Will the Canadian Dollars to U.S. Dollar Spot Exchange Rate exceed 1.3600 on Friday September 20, 2024, according to FRED?",0.53,2024-07-15 14:30:00+00:00,70,0.53
+15.481206886362507,"Will the CDC's assessment of the risk posed by mpox to the US general public exceed ""Low"" before October 1, 2024?",0.02,2024-08-23 14:30:00+00:00,40,0.02
+15.65959953510799,Will Democrats have a brokered convention in 2024?,0.02,2024-07-10 14:30:00+00:00,43,0.02
+15.86658153891222,"Before October 1, 2024, will Anthropic announce on the news section of its website that it is planning an IPO?",0.2,2024-08-06 14:30:00+00:00,57,0.2
+15.990154835255051,"Will Russia detonate a nuclear weapon in Ukraine or Ukrainian-held territory before October 1, 2024?",0.1,2024-08-22 14:30:00+00:00,40,0.1
+16.002811102875096,"Will the Federal Reserve cut interest rates before December 1, 2024?",0.85,2024-10-25 14:30:00+00:00,21,0.85
+16.212583998633338,Will Democratic Congresswoman Yadira Caraveo be re-elected in Colorado's 8th Congressional District in the 2024 election?,0.45,2024-10-28 14:30:00+00:00,16,0.45
+16.342085537801665,Will November 2024 have a global temperature increase of <1.25 degrees?,0.05,2024-12-04 15:30:00+00:00,9,0.05
+16.387629504852775,"On Sept 30, 2024 will more than 200 measles cases have been reported in the United States in 2024?",0.95,2024-07-16 14:30:00+00:00,74,0.95
+16.651719461296896,"Will the decision to reallocate the bronze medal in the women's floor exercise at the 2024 Paris Olympics from the US to Romania be overturned before October 1, 2024?",0.05,2024-08-21 14:30:00+00:00,42,0.05
+16.923762141193663,"Will Lara Trump be chosen for a paid position within the Trump White House before January 1, 2025?",0.1,2024-11-14 15:30:00+00:00,52,0.1
+16.984278588663962,"Before Jan 1, 2025, will Ontario Premier Doug Ford call an early provincial election scheduled for 2025?",0.05,2024-12-11 15:30:00+00:00,22,0.05
+17.008477885174205,"At the 2024 Olympics, will at least 5 countries win their debut gold medal?",0.3,2024-07-29 14:30:00+00:00,13,0.3
+17.02878268822078,"Will the US national average retail price of regular gasoline be less than $3.020 for the week of December 9, 2024?",0.6,2024-12-04 15:30:00+00:00,7,0.6
+17.03105865749747,"Before November 5, 2024, will Kalshi ever show Donald Trump with a 70% chance of winning?",0.15,2024-10-28 14:30:00+00:00,10,0.15
+17.077538617879394,"Will Russia have control of Chasiv Yar on October 1, 2024?",0.4,2024-07-25 14:30:00+00:00,69,0.4
+17.108856605632713,"Will SpaceX make any new posts on its Updates page before October 1, 2024? ",0.85,2024-09-10 14:30:00+00:00,21,0.85
+17.24512182942772,"Will ModivCare file for bankruptcy before January 1, 2025?",0.1,2024-11-08 15:30:00+00:00,54,0.1
+17.24901868230907,"Will the US Steel/Nippon Steel merger collapse before January 1, 2025?",0.7,2024-10-25 14:30:00+00:00,68,0.7
+17.289591891526783,"Will Warren Buffett be ranked in the top 5 of the Forbes Real-Time Billionaires List on December 31, 2024?",0.05,2024-11-13 15:30:00+00:00,49,0.05
+17.29724961861303,"Will election night 2024 end without Dave Wasserman, Nate Silver, or Nate Cohn calling the 2024 presidential election?",0.6,2024-10-30 14:30:00+00:00,7,0.6
+17.34400598123546,"Will Tesla deliver more than 450,000 vehicles in Q4 2024? ",0.75,2024-10-21 14:30:00+00:00,74,0.75
+17.510610476724676,"Will Alphabet/Google continuously operate through January 1, 2025, without announcing Eric Schmidt's return as CEO or as a member of its Board of Directors?",0.95,2024-11-21 15:30:00+00:00,42,0.95
+18.242672505952015,"Will any new iPhone model be announced supporting Wi-Fi 7 before October 1, 2024?
+",0.95,2024-08-09 14:30:00+00:00,35,0.95
+18.300945907817695,"Will Donald Trump sell any shares of Trump Media before October 1, 2024, as revealed by a Form 4 filing?",0.18,2024-09-17 14:30:00+00:00,13,0.18
+18.43995711048452,Will China's youth unemployment rate be less than or equal to 17.0 for October 2024?,0.3,2024-11-07 15:30:00+00:00,19,0.3
+18.460743579659077,Will a Claude model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 3rd Quarter of 2024?,0.1,2024-09-16 14:30:00+00:00,15,0.1
+18.55196589561672,Will a Grok model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 3rd Quarter of 2024?,0.24,2024-09-16 14:30:00+00:00,14,0.24
+18.7689464486624,"Will the number of active US oil drilling rigs be less than 585 on December 27, 2024?",0.75,2024-11-19 15:30:00+00:00,39,0.75
+19.157851690348338,"Will exactly 2 Starship launches reach an altitude of 160 kilometers between July 1, 2024 and Sept 30, 2024?",0.25,2024-07-11 14:30:00+00:00,83,0.25
+19.81038668743988,Will the Fed cut rates by 25 bps at their September meeting?,0.75,2024-08-22 14:30:00+00:00,27,0.75
+19.813678476477342,"Will Dogecoin close at below $0.50 a share every day before January 1, 2025?",0.85,2024-12-04 15:30:00+00:00,29,0.85
+19.880976355186256,"Will Michael Jordan's net worth exceed that of Starbucks founder Howard Schultz on December 31, 2024? ",0.95,2024-12-12 15:30:00+00:00,20,0.95
+19.923789659357766,Will Tesla increase its deliveries in Q4 2024 compared with Q3 2024? ,0.85,2024-12-09 15:30:00+00:00,25,0.85
+20.01312414341901,"Will the CDC confirm a case of Clade I mpox in a US resident before August 23, 2024?",0.15,2024-08-14 14:30:00+00:00,12,0.15
+20.144455313382203,Will the Seattle-Tacoma-Bellevue WA metro area experience exactly 1 day with an Air Quality Index value above 150 in the 3rd quarter of 2024?,0.3,2024-08-01 14:30:00+00:00,62,0.3
+20.21766280218624,"Will Tesla's stock price be under $420 a share on December 31, 2024?",0.85,2024-12-06 15:30:00+00:00,27,0.85
+20.25146428148036,Will a Gemini model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 4th Quarter of 2024?,0.3,2024-10-28 14:30:00+00:00,66,0.3
+20.26972177296918,"Before October 1, 2024, will Tech Crunch report new layoffs at Microsoft?",0.85,2024-08-09 14:30:00+00:00,34,0.85
+20.28854005424632,Will Nancy Pelosi's stock portfolio beat Berkshire Hathaway in 2024?,0.6,2024-12-02 15:30:00+00:00,29,0.6
+20.36185663891772,Will November 2024 have a global temperature increase of greater than or equal to 1.25 degrees and less than or equal to 1.31 degrees?,0.075,2024-12-04 15:30:00+00:00,9,0.075
+20.442753746990583,"Will Rivian make any posts at its Stories site before Jan 1, 2025?",0.95,2024-11-21 15:30:00+00:00,42,0.95
+20.514545201321972,"Will the Hudson Bay Mountain ski resort be listed as Open by On the Snow's Ski Report on December 8, 2024?",0.85,2024-11-13 15:30:00+00:00,25,0.85
+20.528139023742767,"Will the  CBOE S&P 500 3-Month Volatility Index (VXVCLS)        
+ be higher Year-over-Year on September 20, 2024?",0.75,2024-08-13 14:30:00+00:00,41,0.75
+20.65852477326055,"Will Hawaii voters approve the constitutional amendment on the ballot in 2024, which would repeal the state's ban on same-sex marriage?",0.85,2024-10-31 14:30:00+00:00,7,0.85
+20.75042299486797,"Will Angola confirm Clade I mpox infections before October 1, 2024?",0.55,2024-08-23 14:30:00+00:00,40,0.55
+20.765959275380325,"Will Alexandre de Moraes cease to be a minister of the Supreme Federal Court of Brazil before October 1, 2024?",0.05,2024-09-03 14:30:00+00:00,28,0.05
+20.774814091073438,"Will the temperature in Jacksonville, FL ever exceed 80 degrees F in the entire month of December 2024?",0.1,2024-11-26 15:30:00+00:00,37,0.1
+21.532171457664703,"Will there be a US presidential debate held on September 10, 2024?",0.69,2024-07-16 14:30:00+00:00,56,0.69
+21.630210083640925,"Will more than 60 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.3,2024-08-08 14:30:00+00:00,38,0.3
+21.663629967665383,"Will Texas have 15.0 million or more residents living in drought on December 31, 2024?",0.85,2024-11-11 15:30:00+00:00,50,0.85
+21.900673607050695,Will Hikaru Nakamura win the Speed Chess Championship 2024?,0.3,2024-08-30 14:30:00+00:00,9,0.3
+22.067808492692805,"Will OpenAI publish information describing Q* (Q-Star) by Sept 30, 2024?",0.25,2024-07-09 14:30:00+00:00,85,0.25
+22.260594078347964,Will Taylor Swift win 4 or more awards at the 2024 MTV Video Music Awards?,0.85,2024-09-02 14:30:00+00:00,9,0.85
+22.679049281159,"Will Astro Bot win in any of these categories at the 2024 Golden Joystick Awards?
+",0.7,2024-11-07 15:30:00+00:00,14,0.7
+22.772246020307133,"Will more than 20 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.95,2024-08-08 14:30:00+00:00,38,0.95
+23.161633914947622,"Will US airline passenger volume be for the week of Christmas through New Years Eve 2024 be less than or equal to 17 million, according to the TSA?",0.05,2024-12-13 15:30:00+00:00,21,0.05
+23.17183077918038,Will the Federal Register list 3 or more executive orders by President Joe Biden for December 2024?,0.7,2024-11-18 15:30:00+00:00,40,0.7
+23.22492691019218,"Before October 1, 2024, will any of these prominent Democrats appear as guests on the Lex Fridman podcast?",0.13,2024-09-20 14:30:00+00:00,10,0.13
+23.268052548547132,"Will rapper 50 Cent endorse Donald Trump in the 2024 election before November 5, 2024?",0.125,2024-10-23 14:30:00+00:00,15,0.125
+23.328390372415853,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.4%?,0.05,2024-08-22 14:30:00+00:00,19,0.05
+23.477474407512553,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.0% or less?,0.1,2024-08-22 14:30:00+00:00,19,0.1
+23.665851375134135,"Will Sheikh Hasina get asylum in the United Kingdom before October 1, 2024?",0.05,2024-08-08 14:30:00+00:00,55,0.05
+23.77591035941161,"Will the lithium carbonate (CNY/T) price fall below 70,000 before October 1, 2024?",0.45,2024-09-12 14:30:00+00:00,20,0.45
+23.78249037505695,Will Chris Stapleton win an award in any of these 2024 CMA Awards categories?,0.85,2024-11-13 15:30:00+00:00,7,0.85
+23.785206941816348,"Will Catalent, Inc., file its 10-K annual report with the SEC before October 1, 2024?",0.75,2024-09-04 14:30:00+00:00,9,0.75
+23.83992523881232,"Will Elon Musk’s net worth differ from the highest other net worth on the Forbes Real-Time Billionaires list by greater than $70 billion and less than $100 billion as of January 1, 2025?",0.2,2024-11-08 15:30:00+00:00,54,0.2
+23.955080624834444,Will Bo Nix be the starting quarterback for the Denver Broncos in their Week 4 game against the New York Jets?,0.75,2024-08-14 14:30:00+00:00,46,0.75
+24.397917234415047,"Will the US national average retail price of regular gasoline be greater than $3.080 for the week of December 9, 2024?",0.1,2024-12-04 15:30:00+00:00,6,0.1
+24.455461481666994,Will astronauts Suni Williams and Butch Wilmore be on Earth on August 15?,0.56,2024-07-12 14:30:00+00:00,38,0.56
+24.677761764232233,Will a Llama model be ranked #1 overall on the LMSYS Chatbot Arena Leaderboard at the end of the 3rd Quarter of 2024?,0.05,2024-09-16 14:30:00+00:00,14,0.05
+24.773910415880387,Will RCP's polling bias for Trump based on national polls in the month before the 2024 election be greater than or equal to 0 percentage points and less than or equal to 1.0 percentage points?,0.3,2024-10-22 14:30:00+00:00,26,0.3
+24.801032842584075,Will China's youth unemployment rate be greater than 17.0 and less than or equal to 18.0 for October 2024?,0.6,2024-11-07 15:30:00+00:00,21,0.6
+25.291138457393647,"Will Taylor Swift publicly endorse Kamala Harris for president before October 1, 2024?",0.7,2024-08-30 14:30:00+00:00,11,0.7
+25.354710800335454,"Will the US weekly 30-year fixed mortgage rate be below 7.00% on December 31, 2024, according to Freddie Mac?",0.85,2024-11-22 15:30:00+00:00,41,0.85
+25.538846672236534,"Will Keir Starmer's approval rating as Prime Minister of the United Kingdom be less than 50 on September 18, 2024?",0.99,2024-08-16 14:30:00+00:00,42,0.99
+25.730146153151935,"Will the Alpental ski resort be listed as Open by On the Snow's Ski Report on December 6, 2024?",0.175,2024-12-04 15:30:00+00:00,1,0.175
+25.810931557517222,"Will George Soros be ranked in the top 400 richest people in the world on December 31, 2024?",0.01,2024-11-11 15:30:00+00:00,52,0.01
+25.94022106476095,"Will Comex Gold Spot prices exceed $2,700 per ounce before October 1, 2024 according to Yahoo Finance?",0.41,2024-09-13 14:30:00+00:00,18,0.41
+26.151683219934846,"Will the USDA's recall of Boar's Head deli meat be closed before October 1, 2024?",0.106,2024-09-13 14:30:00+00:00,18,0.106
+26.172133965253487,"Will more than 30 Chinese aircraft violate Taiwan's air defense identification zone (ADIZ) in a single day between August 15 and September 15, 2024?",0.85,2024-08-08 14:30:00+00:00,38,0.85
+26.220280341155615,"Will Matt Eberflus cease to be the Chicago Bears head coach before January 1, 2025?",0.4,2024-11-08 15:30:00+00:00,22,0.4
+26.460204360248632,"Before Sept 30, 2024, will the International Criminal Court issue an arrest warrant for Benjamin Netanyahu?",0.2,2024-08-09 14:30:00+00:00,53,0.2
+26.616519621857126,Will Kelsea Ballerini or Lainey Wilson win the 2024 CMA Award for Female Vocalist of the Year?,0.9,2024-11-14 15:30:00+00:00,6,0.9
+26.769958678910726,"Will Mike Tyson have a public boxing match before January 1, 2025?",0.95,2024-11-06 15:30:00+00:00,10,0.95
+26.868996543788985,Will AfD's vote share be more than 32% in the 2024 Brandenburg state election?,0.2,2024-09-12 14:30:00+00:00,14,0.2
+27.206964718259314,"Will Big Lots file for bankruptcy before September 30, 2024?",0.85,2024-08-19 14:30:00+00:00,21,0.85
+27.502184049382386,"Will Keir Starmer's approval rating as Prime Minister of the United Kingdom be less than 60 on September 18, 2024?",0.99,2024-08-16 14:30:00+00:00,42,0.99
+27.642467426702478,"Before October 1, 2024, will Stripe announce on the news section of its website that it is planning an IPO?",0.2,2024-07-30 14:30:00+00:00,64,0.2
+27.862718327322273,"Before Sept 30, 2024, will the International Criminal Court issue an arrest warrant for Yoav Gallant?",0.21,2024-07-11 14:30:00+00:00,81,0.21
+27.87913473695368,"Will the temperature in Denver, CO remain below 70 degrees F for the entire month of December 2024?",0.95,2024-11-26 15:30:00+00:00,37,0.95
+27.891464720536952,"Will either major party candidate in California’s 13th Congressional District concede the election before December 1, 2024?",0.15,2024-11-07 15:30:00+00:00,24,0.15
+28.045830657278312,"Will lithium carbonate (CNY/T) prices continuously remain above 70,000 before December 21, 2024?",0.75,2024-11-21 15:30:00+00:00,29,0.75
+28.152382292050845,Will the month over month percentage increase in core CPI inflation in the US in August 2024 be 0.5% or more?,0.01,2024-08-22 14:30:00+00:00,19,0.01
+28.426762932495457,"Will there be a debate between the Republican vice presidential nominee and the Democratic vice presidential nominee before October 1, 2024?",0.6,2024-07-31 14:30:00+00:00,63,0.6
+28.46753237286565,"Will the temperature in New York, NY ever go below 25 degrees F in the entire month of December 2024?",0.75,2024-11-26 15:30:00+00:00,26,0.75
+28.535000340378687,"Before October 1, 2024, will Tech Crunch report new layoffs at Tesla?",0.45,2024-09-05 14:30:00+00:00,26,0.45
+29.023380710641565,"On October 1, 2024, will Ukraine’s offensives reaching at least five miles into Russian territory include Kursk Oblast and no other oblasts?",0.85,2024-08-14 14:30:00+00:00,49,0.85
+29.07947723143911,Will the Seattle-Tacoma-Bellevue WA metro area experience 11 or more days with an Air Quality Index value above 150 in the 3rd quarter of 2024?,0.1,2024-08-01 14:30:00+00:00,62,0.1
+29.13878446044719,Will the Federal Register list 1 or 2 executive orders by President Joe Biden for December 2024?,0.3,2024-11-18 15:30:00+00:00,40,0.3
+29.328702939259777,"Will Pavel Durov leave France before October 1, 2024?",0.1,2024-08-30 14:30:00+00:00,32,0.1
+29.74555097150798,"Will the Federal Reserve cut interest rates before January 1, 2025?",0.9,2024-10-25 14:30:00+00:00,21,0.9
+30.012363637935177,"Will the cheapest new Tesla Model 3 be listed as under $43,000 on December 30, 2024?",0.95,2024-11-12 15:30:00+00:00,48,0.95
+31.007852620490006,"Will the extent of the H5N1 outbreak in dairy cows on Sept 30, 2024, exceed 200 herds?",0.85,2024-07-17 14:30:00+00:00,73,0.85
+31.28133864188542,"On October 1, 2024, will Ukraine’s offensives reaching at least five miles into Russian territory not include Kursk Oblast, but include at least 1 other oblast?",0.15,2024-08-14 14:30:00+00:00,49,0.15
+32.11181948184185,"Will the closing price of CAC 40 be less than 7,200 on December 31, 2024?",0.05,2024-12-06 15:30:00+00:00,27,0.05
+32.214484172356734,"Will Zambia confirm Clade I mpox infections before October 1, 2024?",0.5,2024-08-23 14:30:00+00:00,40,0.5
+32.29039418551027,Will the US unemployment rate be above 4.1% in August 2024?,0.72,2024-07-19 14:30:00+00:00,48,0.72
+32.61926795265615,"Will Prince Tom Iseghohi win the September 21, 2024 Edo state gubernatorial election in Nigeria?",0.01,2024-09-19 14:30:00+00:00,4,0.01
+32.76408185882837,"On Sept 30, 2024 will more than 300 measles cases have been reported in the United States in 2024?",0.4,2024-07-16 14:30:00+00:00,80,0.4
+33.061455036414095,"Will Brian Daboll cease to be the New York Giants head coach before January 1, 2025?",0.15,2024-10-23 14:30:00+00:00,70,0.15
+33.27098762825642,"Before October 1, 2024, will a federal court rule in favor of a challenge to a major Clean Air Act provision, citing Chevron's overturning as a key factor?",0.7,2024-07-26 14:30:00+00:00,63,0.7
+33.475528896656364,"Will US airline passenger volume be for the week of Christmas through New Years Eve 2024 be greater than or equal to 18 million and less than or equal to 19 million, according to the TSA?",0.6,2024-12-13 15:30:00+00:00,21,0.6
+33.52482854658843,Will China's youth unemployment rate be less than or equal to 16.0 for August 2024?,0.02,2024-09-06 14:30:00+00:00,13,0.02
+33.5671905883904,Will China's youth unemployment rate be greater than 19.0 for November 2024?,0.15,2024-11-13 15:30:00+00:00,50,0.15
+34.32387698085049,"Will the year-over-year increase in prices of homes in Hartford, CT in November 2024 be greater than or equal to 7.0%, according to Zillow?",0.05,2024-11-25 15:30:00+00:00,16,0.05
+34.35251073178036,"Will the year-over-year increase in rent in Dallas, TX in November 2024 be greater than or equal to 0.0%, according to Zillow?",0.95,2024-12-10 15:30:00+00:00,1,0.95
+34.43820894597862,"Will Yoon Suk Yeol be President of South Korea on December 31, 2024?",0.85,2024-12-05 15:30:00+00:00,26,0.85
+35.15567331485809,"Will iHeartMedia continuously operate through January 1, 2025, without filing for bankruptcy?",0.9,2024-11-20 15:30:00+00:00,42,0.9
+35.21092369571547,"Will Boeing's aircraft assembly factory workers continuously be on strike, according to the AP's Strikes Hub, through September 30, 2024?",0.89,2024-09-16 14:30:00+00:00,15,0.89
+35.411486850156464,Will 4 or more major Atlantic hurricane (Category 3 or higher) occur in September 2024?,0.05,2024-09-12 14:30:00+00:00,19,0.05
+35.4368842109215,Will the Seattle-Tacoma-Bellevue WA metro area experience 2 to 5 days with an Air Quality Index value above 150 in the 3rd quarter of 2024?,0.4,2024-08-01 14:30:00+00:00,62,0.4
+35.53749846451348,Will Tesla increase its quarterly vehicle deliveries in Q4 2024 on a year-over-year basis?,0.85,2024-11-29 15:30:00+00:00,35,0.85
+35.55560622381731,"On November 29, 2024, Will Apple have the largest market cap in the world?",0.6,2024-11-08 15:30:00+00:00,21,0.6
+35.80154671167582,"Will the temperature in Chicago, IL remain below 60 degrees F for the entire month of December 2024?",0.95,2024-11-26 15:30:00+00:00,37,0.95
+35.930638869683854,"Will the domestic opening weekend box office revenue of Homestead, scheduled to open December 20, 2024, exceed $7,000,000?",0.1,2024-12-11 15:30:00+00:00,13,0.1
+35.965997643512786,"Will the Accumulated Cyclone Energy of the 2024 Atlantic hurricane season be greater than 120 on October 7, 2024?",0.6,2024-08-08 14:30:00+00:00,58,0.6
+36.01915250519368,"Will SpaceX attempt to catch a Starship booster with the tower before Sept 30, 2024?",0.45,2024-07-15 14:30:00+00:00,79,0.45
+36.08280051284952,"Will Doug Pederson cease to be the Jacksonville Jaguars head coach before January 1, 2025?",0.3,2024-10-21 14:30:00+00:00,72,0.3
+36.74742886263725,"Before January 1, 2025, will Stripe announce on the news section of its website that it is planning an IPO?",0.15,2024-11-06 15:30:00+00:00,56,0.15
+37.204602916742935,"Will the US national average retail price of regular gasoline be greater than $3.40 on September 30, 2024, according to AAA?",0.026000000000000002,2024-09-20 14:30:00+00:00,11,0.026000000000000002
+37.31361038362253,"Will Kamala Harris win New Mexico, New Hampshire, Virginia, and Maine in the 2024 election?",0.85,2024-10-29 14:30:00+00:00,9,0.85
+37.38861169047878,"Will the maximum weekly rate of COVID-19 hospitalizations occurring in the United States between June 1 and August 31, 2024 exceed 3.5 per 100,000 people?",0.8,2024-07-23 14:30:00+00:00,59,0.8
+37.399717112437855,Will Netumbo Nandi-Ndaitwah win 55% or more of the vote in the first round of the Namibian presidential election?,0.6,2024-10-31 14:30:00+00:00,34,0.6
+37.71678932721812,"Will 1 Euro be worth less than 1 US Dollar before 2025?
+",0.1,2024-11-14 15:30:00+00:00,48,0.1
+37.73084492352509,"On December 30, 2024, Will Nvidia have the largest market cap in the world?",0.3,2024-11-18 15:30:00+00:00,43,0.3
+37.83438026655047,Will the US State Department approve more than 20 arms sales globally in the fourth quarter of 2024?,0.95,2024-11-01 14:30:00+00:00,27,0.95
+38.02915084304018,"Will the US national average retail price of regular gasoline be greater than $3.30 on September 30, 2024, according to AAA?",0.062,2024-09-20 14:30:00+00:00,10,0.062
+38.17641652364986,"Before December 31, 2024, will Tech Crunch report new layoffs at Netflix?",0.3,2024-11-12 15:30:00+00:00,49,0.3
+38.18124235470951,"Will Spirit Airlines file for bankruptcy before January 1, 2025?",0.65,2024-10-22 14:30:00+00:00,27,0.65
+38.25574823152888,"Before October 1, 2024, will there be an armed forces death in a conflict opposing China to Taiwan, the United States, the Philippines, or Japan?",0.2,2024-07-10 14:30:00+00:00,84,0.2
+38.860711047380796,"Will North Korea test a nuclear weapon before January 1, 2025?",0.3,2024-10-22 14:30:00+00:00,71,0.3
+39.121574520146595,"Will Florida Governor Ron Desantis refrain from naming the replacement for Marco Rubio's Senate seat before January 1, 2025?",0.85,2024-11-25 15:30:00+00:00,38,0.85
+39.38602285343891,"Will Bitcoin reach a new all-time high before October 1, 2024?",0.2,2024-08-01 14:30:00+00:00,62,0.2
+39.558814314573375,"Will the value of China's CSI 300 stock index at market close on December 31st, 2024 be greater than 3,900 and less than 4,150?",0.85,2024-12-13 15:30:00+00:00,20,0.85
+39.89394830645722,"Before October 1, 2024, will Tech Crunch report new layoffs at Rivian?",0.4,2024-08-20 14:30:00+00:00,42,0.4
+40.33026339417324,"Will the cheapest new Tesla Model Y be listed as under $44,990 on December 30, 2024?",0.05,2024-12-12 15:30:00+00:00,18,0.05
+40.954447895785826,"Before January 1, 2025, will Tech Crunch report new layoffs at TikTok or ByteDance?",0.3,2024-12-10 15:30:00+00:00,23,0.3
+41.07450077813658,"Before December 31, 2024, will Tech Crunch report new layoffs at Microsoft?",0.4,2024-11-06 15:30:00+00:00,55,0.4
+41.17753165669824,Will the Fed cut rates by more than 50 bps at their September meeting?,0.05,2024-08-22 14:30:00+00:00,27,0.05
+41.406401186508205,Will Lainey Wilson or Chris Stapleton win the 2024 CMA Award for Single of the Year?,0.9,2024-11-18 15:30:00+00:00,2,0.9
+41.50745608002652,Will Nancy Pelosi's stock portfolio beat the S&P 500 in 2024?,0.95,2024-12-02 15:30:00+00:00,29,0.95
+41.644177263627725,Will RCP's polling bias for Trump based on national polls in the month before the 2024 election be greater than or equal to -2.0 and less than or equal to -1.0 percentage points?,0.2,2024-10-22 14:30:00+00:00,26,0.2
+41.82431523804041,"Will Plug Power file for bankruptcy before October 1, 2024?",0.15,2024-08-28 14:30:00+00:00,34,0.15
+41.847040934852565,Will Orange be the closest color to the 2025 Pantone Color of the Year?,0.3,2024-11-15 15:30:00+00:00,20,0.3
+41.85622033866577,Will Kalenjin athletes win both the men's and women's marathon races at the 2024 Paris Olympics?,0.38,2024-07-15 14:30:00+00:00,26,0.38
+41.92274221819816,Will the New York Yankees lose the 2024 World Series in baseball in exactly 5 games?,0.2,2024-10-23 14:30:00+00:00,9,0.2
+42.78494194633522,"Will Kimberly Cheatle remain Director of the United States Secret Service through September 30, 2024?",0.28,2024-07-16 14:30:00+00:00,7,0.28
+42.85332077082389,"Will the value of China's CSI 300 stock index at market close on December 31st, 2024 be less than or equal to 3,900?",0.05,2024-12-13 15:30:00+00:00,20,0.05
+43.67109031216194,"Will Russia confirm Clade I mpox infections before October 1, 2024?",0.1,2024-08-26 14:30:00+00:00,37,0.1
+43.93719621221963,Will the Boeing Starliner Commercial Crew program make it to 2025 without being cancelled?,0.75,2024-11-22 15:30:00+00:00,41,0.75
+43.98520918635768,"Will any more of Trump's announced Cabinet picks drop out before January 1, 2025?",0.15,2024-12-03 15:30:00+00:00,30,0.15
+44.00406314252418,Will the US State Department approve more than 25 arms sales globally in the fourth quarter of 2024?,0.85,2024-11-01 14:30:00+00:00,61,0.85
+44.08109228324605,Will the Fed hold rates steady at their September meeting?,0.1,2024-08-22 14:30:00+00:00,27,0.1
+44.287910049704415,"Will Keir Starmer's approval rating as Prime Minister of the United Kingdom be less than 40 on September 18, 2024?",0.99,2024-08-16 14:30:00+00:00,42,0.99
+44.66276654628288,"Will Apple announce an iPhone with stacked battery technology before October 1, 2024?
+",0.4,2024-08-02 14:30:00+00:00,61,0.4
+44.66645136162335,"Will Mexico confirm Clade I mpox infections before October 1, 2024?",0.05,2024-08-26 14:30:00+00:00,37,0.05
+44.741491554542606,"Will Tim Walz cease to be Kamala Harriss's running mate before October 1, 2024?",0.05,2024-08-09 14:30:00+00:00,53,0.05
+45.17990036754813,"Will the year-over-year increase in prices of homes in Dallas, TX in November 2024 be greater than or equal to 0.0%, according to Zillow?",0.1,2024-11-25 15:30:00+00:00,16,0.1
+45.33502184878624,"Will the US weekly 30-year fixed mortgage rate be above 6.35% on October 1, 2024, according to Freddie Mac?",0.25,2024-09-09 14:30:00+00:00,23,0.25
+47.36222679480865,"Will the Boeing Starliner Commercial Crew program be canceled before October 1, 2024?",0.1,2024-09-10 14:30:00+00:00,21,0.1
+47.53071487687835,Will China's youth unemployment rate be greater than 16.0 and less than or equal to 17.0 for August 2024?,0.15,2024-09-06 14:30:00+00:00,13,0.15
+47.9031304975976,"Will Super Micro Computer, Inc., file its 10-K annual report with the SEC before October 1, 2024?",0.15,2024-09-02 14:30:00+00:00,28,0.15
+49.02118838014978,"Will Elon Musk or Dana White be chosen for a paid position within the Trump White House before January 1, 2025?",0.05,2024-11-12 15:30:00+00:00,51,0.05
+49.33286717739439,"Will the Federal Reserve cut interest rates before November 1, 2024?",0.01,2024-10-25 14:30:00+00:00,10,0.01
+49.55219932632517,"On December 30, 2024, Will Apple have the largest market cap in the world?",0.75,2024-11-18 15:30:00+00:00,43,0.75
+49.630894365431125,"Will Yahya Sinwar cease to be the acting Chairman of the Hamas Political Bureau before October 1, 2024?",0.1,2024-08-21 14:30:00+00:00,41,0.1
+49.73625281428718,"On Sept 30, 2024 will more than 300 and less than or equal to 400 measles cases have been reported in the United States in 2024?",0.2,2024-08-20 14:30:00+00:00,41,0.2
+49.7758211093968,"Will the year-over-year increase in prices of homes in Virginia Beach, VA in November 2024 be greater than or equal to 4.0%, according to Zillow?",0.7,2024-12-10 15:30:00+00:00,1,0.7
+50.2412353454688,"Will cannabis be removed from Schedule I of the Controlled Substance Act before September 30, 2024?",0.01,2024-08-29 14:30:00+00:00,33,0.01
+50.30328974097069,"Will OpenAI announce GPT-5 before September 30, 2024?
+",0.05,2024-08-29 14:30:00+00:00,32,0.05
+51.0572514191577,"Will Japan confirm Clade I mpox infections before October 1, 2024?",0.05,2024-08-26 14:30:00+00:00,37,0.05
+51.29288520419943,"Will New Delhi experience a ""Hazardous"" air quality index for at least one third of the last two weeks of December 2024?",0.7,2024-12-06 15:30:00+00:00,26,0.7
+51.403343383164646,"Will Helldivers 2 win in any of these categories at the 2024 Golden Joystick Awards?
+",0.7,2024-11-12 15:30:00+00:00,9,0.7
+53.0228312476862,"Will Greg Brockman return to OpenAI following his leave of absence before October 1, 2024?",0.05,2024-08-23 14:30:00+00:00,40,0.05
+54.27983080356596,Will the average daily temperature for December 2024 recorded by the Barrow/Port Rogers NWS weather station (on the Arctic coast of Alaska) exceed the 1945-2023 average for December by ≥6 degrees F?,0.1,2024-12-03 15:30:00+00:00,30,0.1
+55.50912052599996,"Will Bitcoin be worth at least 200,000 Dogecoin on December 30, 2024?",0.95,2024-12-02 15:30:00+00:00,29,0.95
+56.326066177066856,"On October 1, 2024, will Ukraine have no offensives reaching at least five miles into Russian territory?",0.1,2024-08-14 14:30:00+00:00,49,0.1
+58.063667826628276,Will RCP's polling bias for Trump based on national polls in the month before the 2024 election be greater than 1.0 percentage points?,0.15,2024-10-22 14:30:00+00:00,26,0.15
+58.31730210033023,"Will the US national average retail price of regular gasoline be greater than $3.10 on September 30, 2024, according to AAA?",0.868,2024-09-20 14:30:00+00:00,11,0.868
+58.339397291366446,"Will the lowest temperature recorded in Anchorage, Alaska during the entire month of December 2024 be lower than the lowest temperature recorded in Chicago, IL for the month?",0.3,2024-11-29 15:30:00+00:00,33,0.3
+58.610903783739765,"Will the USDA-posted recall affecting Dearborn Sausage Company, Inc be closed before December 1, 2024?",0.15,2024-11-18 15:30:00+00:00,13,0.15
+59.95419356842831,"Will the US national average retail price of regular gasoline be less than $3.00 on September 30, 2024, according to AAA?",0.086,2024-09-20 14:30:00+00:00,11,0.086
+60.97258278754383,"Will the national price of gasoline exceed $3.25 per gallon when accessed by Metaculus Admins on October 1, 2024?",0.25,2024-09-09 14:30:00+00:00,22,0.25
+65.50210732050517,Will the US Federal Reserve's balance sheet have under $550 billion in reverse repurchase agreements at the end of December 2024?,0.7,2024-12-02 15:30:00+00:00,26,0.7
+66.59109275222414,Will the new Prime Minister of Iceland belong to the Social Democratic Alliance after the 2024 parliamentary elections?,0.85,2024-11-11 15:30:00+00:00,53,0.85
+69.57304470928257,"Will ""Rockstar"" by Lisa win the award for Best K-Pop at the 2024 MTV VMAs?",0.75,2024-09-04 14:30:00+00:00,7,0.75
+70.11203727140254,Will Miami have at least 5 days of rain in December 2024?,0.95,2024-12-05 15:30:00+00:00,24,0.95
+71.3576123858467,"Will Apple stock continuously remain below its all-time high before January 1, 2025?",0.125,2024-11-13 15:30:00+00:00,49,0.125
+71.93509713293015,"Will the USDA-posted recall of Pork Dynasty Inc.'s Ready-to-Eat Fried Pork Skin Products issued September 27, 2024 be closed before December 31, 2024?",0.4,2024-10-22 14:30:00+00:00,71,0.4
+73.46569644585969,"Will there be greater than or equal to 3,900 emojis on December 31, 2024?",0.15,2024-11-01 14:30:00+00:00,60,0.15
+84.50501193782819,"Will the lowest temperature recorded in Miami, FL over the entire month of December 2024 never be lower than the highest temperature recorded in Anchorage Alaska for the month?",0.95,2024-11-27 15:30:00+00:00,36,0.95
+92.03369506638091,"Will Jeff Bezos be ranked in the top 2 of the Forbes Real-Time Billionaires List on December 31, 2024?",0.85,2024-12-10 15:30:00+00:00,23,0.85
+99.88543751492035,"Will the number of active US oil drilling rigs be greater than or equal to 585 and less than or equal to 590 on December 27, 2024?",0.525,2024-11-19 15:30:00+00:00,39,0.525
+108.74676864844842,"Before January 1, 2025, will the International Criminal Court issue an arrest warrant for Benjamin Netanyahu?",0.7,2024-11-15 15:30:00+00:00,5,0.7
+111.6009077936,"Will Intel get dropped from the Dow Jones Industrial Average before October 1, 2024?",0.1,2024-09-11 14:30:00+00:00,20,0.1

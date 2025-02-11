@@ -1,3 +1,9 @@
+q1ai
+metac-bot-template
+forecasting-tools
+tokens.yaml
+tokens.yaml.gpg
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
