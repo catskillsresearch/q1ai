@@ -6,6 +6,7 @@ class Claude(LLM):
 
     def __init__(self, system_role):
         super().__init__(system_role)
+        self.model = config.CLAUDE_MODEL
        
     def message(self):
         content = self.messages[-1]['content']
@@ -14,10 +15,10 @@ class Claude(LLM):
         headers =  {"Authorization": f"Token {config.METACULUS_TOKEN}",
                     "anthropic-version": "2023-06-01",
                     "content-type": "application/json"}
-        data = {"model": "claude-3-5-sonnet-20240620",
+        self.data = {"model": self.model,
                 "max_tokens": 1024,
                 "messages": [{"role": "user", "content": msg}]}
-        response = requests.post(url, headers=headers, data = json.dumps(data))
+        response = requests.post(url, headers=headers, data = json.dumps(self.data))
         # Check the response status code
         if response.status_code != 200:
             print("Request failed with status code", response.status_code)

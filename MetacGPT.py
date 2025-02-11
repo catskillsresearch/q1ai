@@ -11,8 +11,8 @@ class MetacGPT(LLM):
         url = "https://www.metaculus.com/proxy/openai/v1/chat/completions"
         headers =  {"Authorization": f"Token {config.METACULUS_TOKEN}",
                     "content-type": "application/json"}
-        data = {"model": "gpt-4o",
-                "temperature": 0,
+        data = {"model": config.OPENAI_MODEL,
+                "temperature": 0.2,
                 "messages": self.messages}
         response = requests.post(url, headers=headers, data = json.dumps(data))
         # Check the response status code

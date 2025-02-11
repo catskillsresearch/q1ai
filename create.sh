@@ -17,3 +17,5 @@ pip install jupyter_nbextensions_configurator
 pip install jupyterlab graphcat pygraphviz pickleshare
 cd metac-bot-template
 poetry install
+pip install fireducks
+
