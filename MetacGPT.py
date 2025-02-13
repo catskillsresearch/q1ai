@@ -8,13 +8,11 @@ class MetacGPT(LLM):
         super().__init__(system_role)
         
     def message(self):
-        url = "https://www.metaculus.com/proxy/openai/v1/chat/completions"
         headers =  {"Authorization": f"Token {config.METACULUS_TOKEN}",
                     "content-type": "application/json"}
-        data = {"model": config.OPENAI_MODEL,
-                "temperature": 0.2,
+        data = {"model": config.METACULUS_OPENAI_MODEL,
                 "messages": self.messages}
-        response = requests.post(url, headers=headers, data = json.dumps(data))
+        response = requests.post(config.METACULUS_OPENAI_PROXY, headers=headers, data = json.dumps(data))
         # Check the response status code
         if response.status_code != 200:
             print("Request failed with status code", response.status_code)

@@ -6,11 +6,10 @@ class Claude(LLM):
 
     def __init__(self, system_role):
         super().__init__(system_role)
-        self.model = config.CLAUDE_MODEL
+        self.model = config.METACULUS_CLAUDE_MODEL
        
     def message(self):
         content = self.messages[-1]['content']
-        url = "https://www.metaculus.com/proxy/anthropic/v1/messages"
         msg = self.system_role + '\n\n' + content
         headers =  {"Authorization": f"Token {config.METACULUS_TOKEN}",
                     "anthropic-version": "2023-06-01",
@@ -18,7 +17,7 @@ class Claude(LLM):
         self.data = {"model": self.model,
                 "max_tokens": 1024,
                 "messages": [{"role": "user", "content": msg}]}
-        response = requests.post(url, headers=headers, data = json.dumps(self.data))
+        response = requests.post(config.METACULUS_CLAUDE_PROXY, headers=headers, data = json.dumps(self.data))
         # Check the response status code
         if response.status_code != 200:
             print("Request failed with status code", response.status_code)
